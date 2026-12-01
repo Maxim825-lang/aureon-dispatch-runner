@@ -175,3 +175,10 @@
 [2026-12-01 22:08:23 MSK] AUR-F07-W1: review r4 PR #165: ACCEPT WITH NOTES H0 M0 L2
 [2026-12-01 22:08:30 MSK] AUR-F07-W1: MERGED PR #165 as 8215717940
 [2026-12-01 22:08:30 MSK] AUR-F07-W1: -> done: merged 8215717940, ревью ACCEPT WITH NOTES
+[2026-12-01 22:08:39 MSK] LIMITS: 5h 62.0% (reset 02.12 01:26 MSK), week 31.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 22:09:14 MSK] AUTOGEN: queued AUR-F05-W1 (issue #58): Issue #58 [AUR-F05] Панель AI-агентов — реализовать первый самостоятельный срез: экран /agents со списком, фильтрами по 
+[2026-12-01 22:09:15 MSK] AUR-F05-W1: start on dispatch/aur-f05-w1
+[2026-12-01 22:13:12 MSK] AUR-F05-W1: checks failed, codex fix attempt 1
+[2026-12-01 22:15:41 MSK] AUR-F05-W1: checks failed, codex fix attempt 2
+[2026-12-01 22:17:50 MSK] LIMITS: 5h 73.0% (reset 02.12 01:26 MSK), week 32.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 22:17:50 MSK] AUR-F05-W1: -> blocked: проверки не прошли после 2 попыток: npx next build

@@ -215,6 +215,13 @@
    "head": "56dd83cf0a8797a33eba4e77d6637d4562015a4b",
    "note": "merged 8215717940, ревью ACCEPT WITH NOTES",
    "at": "01.12 22:08 MSK"
+  },
+  "AUR-F05-W1": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f05-w1",
+   "attempts": 1,
+   "note": "проверки не прошли после 2 попыток: npx next build",
+   "at": "01.12 22:17 MSK"
   }
  },
  "current": null,
@@ -225,9 +232,9 @@
   "at": "01.12 22:08 MSK"
  },
  "limits": {
-  "at": "01.12 21:44 MSK",
-  "p": 33.0,
-  "s": 26.0,
+  "at": "01.12 22:17 MSK",
+  "p": 73.0,
+  "s": 32.0,
   "p_reset": 1796164006,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 01:26 MSK",
@@ -239,7 +246,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 0,
+ "consec_blocked": 1,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

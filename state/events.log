@@ -100,3 +100,9 @@
 [2026-12-01 18:41:31 MSK] PR5-LOW-REDACT-CASE: review r1 PR #153: REJECT H1 M0 L0
 [2026-12-01 18:42:40 MSK] PR5-LOW-REDACT-CASE: review r2 PR #153: REJECT H1 M1 L1
 [2026-12-01 18:42:40 MSK] PR5-LOW-REDACT-CASE: -> blocked: ревью после доработки: REJECT H1 M1
+[2026-12-01 18:42:44 MSK] AUR-F16: start on dispatch/aur-f16
+[2026-12-01 18:47:41 MSK] AUR-F16: draft PR #157 head 3213f04a9c
+[2026-12-01 18:50:57 MSK] AUR-F16: review r1 PR #157: REJECT H0 M2 L0
+[2026-12-01 18:58:43 MSK] AUR-F16: checks failed, codex fix attempt 1
+[2026-12-01 19:02:38 MSK] AUR-F16: review r2 PR #157: REJECT H1 M3 L1
+[2026-12-01 19:02:38 MSK] AUR-F16: -> blocked: ревью после доработки: REJECT H1 M3

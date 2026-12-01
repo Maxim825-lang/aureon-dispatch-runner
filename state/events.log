@@ -198,3 +198,12 @@
 [2026-12-01 22:35:48 MSK] AUR-F02-W1: MERGED PR #167 as fd394b8320
 [2026-12-01 22:35:48 MSK] AUR-F02-W1: -> done: merged fd394b8320, ревью ACCEPT WITH NOTES
 [2026-12-01 22:35:55 MSK] PAUSE: 5ч окно 93.0% ≥ 90.0% — ждём сброса 02.12 01:26 MSK
+[2026-12-02 01:36:45 MSK] LIMITS: 5h 0.0% (reset 02.12 06:36 MSK), week 36.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-02 01:37:12 MSK] AUTOGEN: queued AUR-F11-W1 (issue #64): Issue #64 [AUR-F11] GitHub-панель — реализовать первую часть Вехи 1: отдельный экран /github для просмотра веток, послед
+[2026-12-02 01:37:13 MSK] AUR-F11-W1: start on dispatch/aur-f11-w1
+[2026-12-02 01:41:00 MSK] AUR-F11-W1: checks failed, codex fix attempt 1
+[2026-12-02 01:43:22 MSK] AUR-F11-W1: draft PR #168 head 02d48192e7
+[2026-12-02 01:43:41 MSK] AUR-F11-W1: review r1 PR #168: REJECT H0 M1 L0
+[2026-12-02 01:48:03 MSK] AUR-F11-W1: review r2 PR #168: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-02 01:48:10 MSK] AUR-F11-W1: MERGED PR #168 as 1455382e11
+[2026-12-02 01:48:10 MSK] AUR-F11-W1: -> done: merged 1455382e11, ревью ACCEPT WITH NOTES

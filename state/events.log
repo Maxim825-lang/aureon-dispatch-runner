@@ -119,3 +119,11 @@
 [2026-12-01 19:15:49 MSK] AUR-F22-W2: review r1 PR #159: ACCEPT WITH NOTES H0 M0 L2
 [2026-12-01 19:15:57 MSK] AUR-F22-W2: MERGED PR #159 as f538923be8
 [2026-12-01 19:15:57 MSK] AUR-F22-W2: -> done: merged f538923be8, ревью ACCEPT WITH NOTES
+[2026-12-01 19:16:45 MSK] AUTOGEN: queued AUR-F06-W1 (issue #59): Issue #59 [AUR-F06] Визуализация выполнения — реализовать первую веху отдельным экраном таймлайна запуска с прогрессом и
+[2026-12-01 19:16:46 MSK] AUR-F06-W1: start on dispatch/aur-f06-w1
+[2026-12-01 19:22:16 MSK] AUR-F06-W1: checks failed, codex fix attempt 1
+[2026-12-01 19:23:35 MSK] AUR-F06-W1: draft PR #160 head a467c4707b
+[2026-12-01 19:23:54 MSK] AUR-F06-W1: review r1 PR #160: REJECT H0 M1 L0
+[2026-12-01 19:26:54 MSK] AUR-F06-W1: checks failed, codex fix attempt 1
+[2026-12-01 19:29:37 MSK] AUR-F06-W1: review r2 PR #160: REJECT H0 M1 L1
+[2026-12-01 19:29:37 MSK] AUR-F06-W1: -> blocked: ревью после доработки: REJECT H0 M1

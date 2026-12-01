@@ -152,19 +152,28 @@
    "head": "ac2d7e61a71e6bab6cbf5ab80153430cd31f9d5d",
    "note": "merged 07f5737606, ревью ACCEPT WITH NOTES",
    "at": "01.12 19:09 MSK"
+  },
+  "AUR-F22-W2": {
+   "status": "done",
+   "branch": "dispatch/aur-f22-w2",
+   "attempts": 1,
+   "pr": 159,
+   "head": "e8ce707d67c9f33e5efcd20dbc619067b87daceb",
+   "note": "merged f538923be8, ревью ACCEPT WITH NOTES",
+   "at": "01.12 19:15 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-F21-W2",
-  "pr": 158,
-  "merge_sha": "07f5737606d7244c15700b1881a5e4afa82c4182",
-  "at": "01.12 19:09 MSK"
+  "id": "AUR-F22-W2",
+  "pr": 159,
+  "merge_sha": "f538923be8c80db42a064fc50dd0c47d108a7bde",
+  "at": "01.12 19:15 MSK"
  },
  "limits": {
-  "at": "01.12 19:02 MSK",
-  "p": 41.0,
-  "s": 12.0,
+  "at": "01.12 19:09 MSK",
+  "p": 48.0,
+  "s": 13.0,
   "p_reset": 1796145641,
   "s_reset": 1796665824,
   "p_reset_h": "01.12 20:20 MSK",

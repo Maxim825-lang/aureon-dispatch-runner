@@ -106,3 +106,10 @@
 [2026-12-01 18:58:43 MSK] AUR-F16: checks failed, codex fix attempt 1
 [2026-12-01 19:02:38 MSK] AUR-F16: review r2 PR #157: REJECT H1 M3 L1
 [2026-12-01 19:02:38 MSK] AUR-F16: -> blocked: ревью после доработки: REJECT H1 M3
+[2026-12-01 19:02:44 MSK] LIMITS: 5h 41.0% (reset 01.12 20:20 MSK), week 12.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 19:03:33 MSK] AUTOGEN: queued AUR-F21-W2 (issue #74): Issue #74 [AUR-F21] Доска задач проекта — после влитого PR #107 добавить в карточку задачи смену статуса, назначение исп
+[2026-12-01 19:03:34 MSK] AUR-F21-W2: start on dispatch/aur-f21-w2
+[2026-12-01 19:08:40 MSK] AUR-F21-W2: draft PR #158 head ac2d7e61a7
+[2026-12-01 19:09:07 MSK] AUR-F21-W2: review r1 PR #158: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-01 19:09:16 MSK] AUR-F21-W2: MERGED PR #158 as 07f5737606
+[2026-12-01 19:09:16 MSK] AUR-F21-W2: -> done: merged 07f5737606, ревью ACCEPT WITH NOTES

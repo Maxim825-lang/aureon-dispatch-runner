@@ -143,19 +143,28 @@
    "head": "830ff76406e5759ec307298399bbcfb50a36ff42",
    "note": "ревью после доработки: REJECT H1 M3",
    "at": "01.12 19:02 MSK"
+  },
+  "AUR-F21-W2": {
+   "status": "done",
+   "branch": "dispatch/aur-f21-w2",
+   "attempts": 1,
+   "pr": 158,
+   "head": "ac2d7e61a71e6bab6cbf5ab80153430cd31f9d5d",
+   "note": "merged 07f5737606, ревью ACCEPT WITH NOTES",
+   "at": "01.12 19:09 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUDIT-EVALS",
-  "pr": 138,
-  "merge_sha": "a98255622b2825d103cc2e49b39805ea5a7f78a2",
-  "at": "30.11 11:22 MSK"
+  "id": "AUR-F21-W2",
+  "pr": 158,
+  "merge_sha": "07f5737606d7244c15700b1881a5e4afa82c4182",
+  "at": "01.12 19:09 MSK"
  },
  "limits": {
-  "at": "01.12 18:42 MSK",
-  "p": 17.0,
-  "s": 8.0,
+  "at": "01.12 19:02 MSK",
+  "p": 41.0,
+  "s": 12.0,
   "p_reset": 1796145641,
   "s_reset": 1796665824,
   "p_reset_h": "01.12 20:20 MSK",
@@ -167,7 +176,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 2,
+ "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

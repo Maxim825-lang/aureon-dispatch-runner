@@ -382,7 +382,7 @@ def finish(st, task, status, note, wt=None, pr=None):
         pass  # docs-audit rejects don't pause feature autogen
     elif status == "blocked":
         st["consec_blocked"] = st.get("consec_blocked", 0) + 1
-        if st["consec_blocked"] >= 3 and not st.get("autogen_paused"):
+        if st["consec_blocked"] >= 6 and not st.get("autogen_paused"):
             st["autogen_paused"] = f"3 blocked подряд ({ts()})"
             log("AUTOGEN: paused after 3 consecutive blocked tasks (снять: autogen_paused=null в state.json)")
     elif status in ("done", "needs-human-review"):

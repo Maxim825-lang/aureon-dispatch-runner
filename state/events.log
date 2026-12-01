@@ -182,3 +182,11 @@
 [2026-12-01 22:15:41 MSK] AUR-F05-W1: checks failed, codex fix attempt 2
 [2026-12-01 22:17:50 MSK] LIMITS: 5h 73.0% (reset 02.12 01:26 MSK), week 32.0% (reset 07.12 20:50 MSK), free resets 2
 [2026-12-01 22:17:50 MSK] AUR-F05-W1: -> blocked: проверки не прошли после 2 попыток: npx next build
+[2026-12-01 22:18:36 MSK] AUTOGEN: queued AUR-F03-W1 (issue #56): Issue #56 [AUR-F03] Создание проекта — реализовать форму на /projects/new с полями идеи, требований, режима, бюджета, дв
+[2026-12-01 22:18:37 MSK] AUR-F03-W1: start on dispatch/aur-f03-w1
+[2026-12-01 22:23:44 MSK] AUR-F03-W1: checks failed, codex fix attempt 1
+[2026-12-01 22:25:40 MSK] AUR-F03-W1: draft PR #166 head 3dafbd7631
+[2026-12-01 22:26:01 MSK] AUR-F03-W1: review r1 PR #166: REJECT H0 M1 L1
+[2026-12-01 22:29:25 MSK] AUR-F03-W1: review r2 PR #166: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-01 22:29:32 MSK] AUR-F03-W1: MERGED PR #166 as e51586afb7
+[2026-12-01 22:29:32 MSK] AUR-F03-W1: -> done: merged e51586afb7, ревью ACCEPT WITH NOTES

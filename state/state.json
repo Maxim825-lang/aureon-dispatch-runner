@@ -222,14 +222,23 @@
    "attempts": 1,
    "note": "проверки не прошли после 2 попыток: npx next build",
    "at": "01.12 22:17 MSK"
+  },
+  "AUR-F03-W1": {
+   "status": "done",
+   "branch": "dispatch/aur-f03-w1",
+   "attempts": 1,
+   "pr": 166,
+   "head": "cafd64aad022c55735a33a2d37d1f6825879c347",
+   "note": "merged e51586afb7, ревью ACCEPT WITH NOTES",
+   "at": "01.12 22:29 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-F07-W1",
-  "pr": 165,
-  "merge_sha": "821571794072d64300392d371bf0878f97f376fe",
-  "at": "01.12 22:08 MSK"
+  "id": "AUR-F03-W1",
+  "pr": 166,
+  "merge_sha": "e51586afb788b17671888dd0f33b24608647ca53",
+  "at": "01.12 22:29 MSK"
  },
  "limits": {
   "at": "01.12 22:17 MSK",
@@ -246,7 +255,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 1,
+ "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

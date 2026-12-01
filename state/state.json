@@ -67,8 +67,10 @@
    "status": "blocked",
    "branch": "dispatch/pr5-low-redact-case",
    "attempts": 1,
-   "note": "проверки не прошли после 2 попыток: python3 -m pytest -q tests/test_redact.py",
-   "at": "30.11 10:27 MSK"
+   "note": "ревью после доработки: REJECT H1 M1",
+   "at": "01.12 18:42 MSK",
+   "pr": 153,
+   "head": "4e6c9c5e25e9e8ced9db49d50cb26a1111de2e14"
   },
   "SEC-SETUP-MCP-PIN": {
    "status": "needs-human-review",
@@ -142,12 +144,12 @@
   "at": "30.11 11:22 MSK"
  },
  "limits": {
-  "at": "01.12 13:47 MSK",
-  "p": 18.0,
-  "s": 5.0,
-  "p_reset": 1796123936,
+  "at": "01.12 18:40 MSK",
+  "p": 14.0,
+  "s": 8.0,
+  "p_reset": 1796145641,
   "s_reset": 1796665824,
-  "p_reset_h": "01.12 14:18 MSK",
+  "p_reset_h": "01.12 20:20 MSK",
   "s_reset_h": "07.12 20:50 MSK",
   "credits": 2,
   "plan": "plus",
@@ -156,7 +158,8 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 5,
- "autogen_paused": "3 blocked подряд (01.12 09:20 MSK)",
- "gen_fail": 0
+ "consec_blocked": 1,
+ "autogen_paused": null,
+ "gen_fail": 0,
+ "mig_docs_pause": true
 }

@@ -92,3 +92,11 @@
 [2026-12-01 18:29:03 MSK] AUR-F35: review r1 PR #144: REJECT H0 M3 L0
 [2026-12-01 18:39:21 MSK] AUR-F35: review r2 PR #144: REJECT H0 M3 L1
 [2026-12-01 18:39:21 MSK] AUR-F35: -> blocked: ревью после доработки: REJECT H0 M3
+[2026-12-01 18:40:06 MSK] AUTOGEN: unpaused (docs-blocked no longer counted)
+[2026-12-01 18:40:06 MSK] CONTROL: autogen_paused=None
+[2026-12-01 18:40:06 MSK] CONTROL: requeue PR5-LOW-REDACT-CASE
+[2026-12-01 18:40:08 MSK] PR5-LOW-REDACT-CASE: start on dispatch/pr5-low-redact-case
+[2026-12-01 18:41:11 MSK] PR5-LOW-REDACT-CASE: draft PR #153 head dafb328ff4
+[2026-12-01 18:41:31 MSK] PR5-LOW-REDACT-CASE: review r1 PR #153: REJECT H1 M0 L0
+[2026-12-01 18:42:40 MSK] PR5-LOW-REDACT-CASE: review r2 PR #153: REJECT H1 M1 L1
+[2026-12-01 18:42:40 MSK] PR5-LOW-REDACT-CASE: -> blocked: ревью после доработки: REJECT H1 M1

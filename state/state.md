@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 01.12 18:39 MSK_
+_обновлено 01.12 18:42 MSK_
 
 **Текущая задача:** —
 **Последняя готовая:** AUDIT-EVALS → PR #138, merge `a98255622b` (30.11 11:22 MSK)
-**Codex лимиты (01.12 13:47 MSK):** 5ч 18.0% (сброс 01.12 14:18 MSK), неделя 5.0% (сброс 07.12 20:50 MSK), бесплатных сбросов: 2, план plus
+**Codex лимиты (01.12 18:40 MSK):** 5ч 14.0% (сброс 01.12 20:20 MSK), неделя 8.0% (сброс 07.12 20:50 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -15,7 +15,7 @@ _обновлено 01.12 18:39 MSK_
 | LOW-114-BLOB-MIME | done | #130 | merged 9112953a1b, ревью ACCEPT |
 | DOC-README-ENV | needs-human-review | #131 | ревью ACCEPT; чувствительные файлы: aureon-analytics-web/.env.example |
 | LOW-111-REDACT-SNAPSHOT | blocked | #132 | ревью после доработки: REJECT H3 M0 |
-| PR5-LOW-REDACT-CASE | blocked |  | проверки не прошли после 2 попыток: python3 -m pytest -q tests/test_redact.py |
+| PR5-LOW-REDACT-CASE | blocked | #153 | ревью после доработки: REJECT H1 M1 |
 | SEC-SETUP-MCP-PIN | needs-human-review | #134 | ревью ACCEPT WITH NOTES; чувствительные файлы: .claude/helpers/setup-mcp.sh, .mcp.json |
 | AUDIT-RECEIPTS | blocked | #139 | ревью после доработки: REJECT H0 M1 |
 | AUDIT-RECOVERY | blocked | #140 | ревью после доработки: REJECT H0 M2 |

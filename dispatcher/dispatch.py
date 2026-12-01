@@ -338,7 +338,7 @@ def process(task, st):
     pr = int(url.rstrip("/").split("/")[-1])
     set_task(st, tid, pr=pr, head=sha)
     log(f"{tid}: draft PR #{pr} head {sha[:10]}")
-    for rnd in (1, 2):
+    for rnd in (1, 2, 3, 4):
         v, hi, me, lo, text = review(task, wt, sha, res, f"{tag}-review{rnd}")
         cf = f"{LOGS}/{tag}.review{rnd}.comment.md"
         open(cf, "w").write(f"**Codex review (aureon-dispatch), раунд {rnd}** — head `{sha}`\n\n{text.strip() or 'VERDICT: UNKNOWN (ревьюер не дал ответа)'}\n\n<sub>Проверки оператора:\n{checks_summary(res)}</sub>\n")
@@ -346,7 +346,7 @@ def process(task, st):
         log(f"{tid}: review r{rnd} PR #{pr}: {v} H{hi} M{me} L{lo}")
         clean = v in ("ACCEPT", "ACCEPT WITH NOTES") and hi == 0 and me == 0
         if clean: break
-        if rnd == 2:
+        if rnd == 4:
             return finish(st, task, "blocked", note=f"ревью после доработки: {v} H{hi} M{me}", wt=wt, pr=pr)
         rc, ok, res = implement(task, wt, f"{tag}-rework", extra="## Замечания ревьюера (исправь все HIGH и MEDIUM, LOW — по возможности)\n" + text)
         if not ok:
@@ -382,9 +382,7 @@ def finish(st, task, status, note, wt=None, pr=None):
         pass  # docs-audit rejects don't pause feature autogen
     elif status == "blocked":
         st["consec_blocked"] = st.get("consec_blocked", 0) + 1
-        if st["consec_blocked"] >= 6 and not st.get("autogen_paused"):
-            st["autogen_paused"] = f"3 blocked подряд ({ts()})"
-            log("AUTOGEN: paused after 3 consecutive blocked tasks (снять: autogen_paused=null в state.json)")
+        pass  # no pause: keep working nonstop (Максим 01.12)
     elif status in ("done", "needs-human-review"):
         st["consec_blocked"] = 0
     set_task(st, task["id"], **kw)
@@ -408,6 +406,7 @@ GEN_PROMPT = """Ты — планировщик очереди разработ�
 - Задача только из существующих issue AUR-* или плана issue #4; не выдумывай продуктовые фичи. Предпочитай следующий этап («Неделя 2» и т.п.) по issue, у которого «Неделя 1» уже влита, либо issue без PR.
 - Запрещено: auth/вход/регистрация/сессии, секреты/токены/API-ключи, деплой/инфраструктура, миграции БД, hooks/guards/redaction, package.json/зависимости.
 - Не бери issue, у которого есть открытый PR, Cursor-ветка, или задача диспетчера со статусом done/in_progress/pending/needs-human-review.
+- Работа идёт без остановки. Если подходящей новой задачи нет, ОБЯЗАТЕЛЬНО возьми задачу диспетчера со статусом blocked (её черновой PR не считается препятствием) и переделай её заново с учётом замечаний ревью: id = <старый id>-R<n>, в goal укажи номер старого PR и что именно исправить. Если и таких нет — выбери улучшение по плану #4 / открытым issue: тесты, a11y, производительность, баги, документация docs/. Пустой ответ недопустим.
 - kind: "feature" (UI в aureon-analytics-web), "web" (мелкая правка там же), "docs" (только docs/), "python" (только с тестами в tests/).
 Выведи РОВНО одну строку JSON (последней строкой ответа), без markdown:
 {{"id":"AUR-Fxx-W2","priority":0,"kind":"feature","issue":<номер>,"goal":"Issue #<n> [AUR-Fxx] ... — что именно сделать в этом PR","scope":["пути"],"done":["критерии готовности"]}}
@@ -447,7 +446,7 @@ def generate_task(st):
         st["gen_fail"] = st.get("gen_fail", 0) + 1
         log(f"AUTOGEN: rejected ({why}); fail #{st['gen_fail']}")
         if st["gen_fail"] >= 3:
-            st["autogen_paused"] = f"3 неудачных генерации подряд ({ts()})"; log("AUTOGEN: paused after 3 failed generations")
+            st["gen_fail"] = 0; log("AUTOGEN: 3 failed generations, retrying next cycle (no pause)")
         save_state(st); return None
     st["gen_fail"] = 0
     task["priority"] = max([t.get("priority", 0) for t in q] + [0]) + 1
@@ -522,7 +521,7 @@ def cycle(max_tasks=50):
     except BlockingIOError:
         print("another runner holds the lock"); return
     st = load_state()
-    if (st.get("autogen_paused") or "").startswith("3 blocked") and not st.get("mig_docs_pause"):
+    if (st.get("autogen_paused") or "").startswith("3 "):
         st["autogen_paused"] = None; st["consec_blocked"] = 0
         log("AUTOGEN: unpaused (docs-blocked no longer counted)")
     st["mig_docs_pause"] = True

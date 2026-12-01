@@ -1,0 +1,37 @@
+name: aureon-dispatch
+on:
+  schedule: [{cron: "*/30 * * * *"}]   # safety net: restarts within ~30 min if the chain breaks
+  workflow_dispatch: {}
+concurrency: {group: aureon-dispatch, cancel-in-progress: false}   # only one dispatcher ever runs
+permissions: {contents: write, actions: write}   # GITHUB_TOKEN: commit state here + re-dispatch itself
+jobs:
+  run:
+    if: vars.ENABLED == 'on'   # master switch (repo variable)
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Tools
+        run: |
+          npm i -g @openai/codex@0.172.0 >/dev/null 2>&1
+          pip install -q pytest >/dev/null 2>&1
+          sudo sysctl -qw kernel.apparmor_restrict_unprivileged_userns=0 || true
+          echo "codex $(codex --version)"
+      - name: Dispatcher
+        env:
+          GH_TOKEN: ${{ secrets.AUREON_PAT }}
+          CODEX_AUTH_KEY: ${{ secrets.CODEX_AUTH_KEY }}
+          RUN_SECONDS: ${{ vars.RUN_SECONDS || '19800' }}
+        run: |
+          git config --global user.name aureon-dispatch-bot
+          git config --global user.email aureon-dispatch-bot@users.noreply.github.com
+          ./runner.sh
+      - name: Chain next run
+        if: success() && vars.CHAIN != 'off'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh workflow run dispatch.yml -R "$GITHUB_REPOSITORY" && echo "next run queued"

@@ -127,3 +127,11 @@
 [2026-12-01 19:26:54 MSK] AUR-F06-W1: checks failed, codex fix attempt 1
 [2026-12-01 19:29:37 MSK] AUR-F06-W1: review r2 PR #160: REJECT H0 M1 L1
 [2026-12-01 19:29:37 MSK] AUR-F06-W1: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-01 19:29:44 MSK] LIMITS: 5h 71.0% (reset 01.12 20:20 MSK), week 17.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 19:30:36 MSK] AUTOGEN: queued AUR-F18-W2 (issue #71): Issue #71 [AUR-F18] Аналитика использования — после влитого PR #102 выполнить приёмку экрана /usage на существующем демо
+[2026-12-01 19:30:38 MSK] AUR-F18-W2: start on dispatch/aur-f18-w2
+[2026-12-01 19:34:42 MSK] AUR-F18-W2: checks failed, codex fix attempt 1
+[2026-12-01 19:37:21 MSK] AUR-F18-W2: draft PR #161 head 771cdb4a50
+[2026-12-01 19:37:40 MSK] AUR-F18-W2: review r1 PR #161: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-01 19:37:48 MSK] AUR-F18-W2: MERGED PR #161 as d5b7cbfc4c
+[2026-12-01 19:37:48 MSK] AUR-F18-W2: -> done: merged d5b7cbfc4c, ревью ACCEPT WITH NOTES

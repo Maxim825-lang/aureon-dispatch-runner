@@ -152,3 +152,11 @@
 [2026-12-01 20:37:13 MSK] AUR-F08-W1: checks failed, codex fix attempt 1
 [2026-12-01 20:39:53 MSK] AUR-F08-W1: checks failed, codex fix attempt 2
 [2026-12-01 20:42:32 MSK] AUR-F08-W1: -> blocked: проверки упали после доработки по ревью
+[2026-12-01 20:42:38 MSK] LIMITS: 5h 18.0% (reset 02.12 01:26 MSK), week 24.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 20:43:20 MSK] AUTOGEN: queued AUR-F19-W2 (issue #72): Issue #72 [AUR-F19] Библиотека шаблонов и onboarding — после влитого PR #103 довести демонстрационный путь от выбора шаб
+[2026-12-01 20:43:21 MSK] AUR-F19-W2: start on dispatch/aur-f19-w2
+[2026-12-01 20:48:51 MSK] AUR-F19-W2: draft PR #164 head a740d684ae
+[2026-12-01 20:49:14 MSK] AUR-F19-W2: review r1 PR #164: REJECT H0 M1 L1
+[2026-12-01 20:52:39 MSK] AUR-F19-W2: review r2 PR #164: REJECT H0 M1 L0
+[2026-12-01 20:52:39 MSK] AUTOGEN: paused after 3 consecutive blocked tasks (снять: autogen_paused=null в state.json)
+[2026-12-01 20:52:39 MSK] AUR-F19-W2: -> blocked: ревью после доработки: REJECT H0 M1

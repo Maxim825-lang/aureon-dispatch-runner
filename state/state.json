@@ -197,6 +197,15 @@
    "head": "6186cbeb0f95459c991ec618f5fdc6a4854b029f",
    "note": "проверки упали после доработки по ревью",
    "at": "01.12 20:42 MSK"
+  },
+  "AUR-F19-W2": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f19-w2",
+   "attempts": 1,
+   "pr": 164,
+   "head": "7eafa7744b024ef79729d7beda60ec11fbf10884",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "01.12 20:52 MSK"
   }
  },
  "current": null,
@@ -207,10 +216,10 @@
   "at": "01.12 19:37 MSK"
  },
  "limits": {
-  "at": "01.12 20:26 MSK",
-  "p": 0.0,
-  "s": 21.0,
-  "p_reset": 1796163998,
+  "at": "01.12 20:42 MSK",
+  "p": 18.0,
+  "s": 24.0,
+  "p_reset": 1796164006,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 01:26 MSK",
   "s_reset_h": "07.12 20:50 MSK",
@@ -221,8 +230,8 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 2,
- "autogen_paused": null,
+ "consec_blocked": 3,
+ "autogen_paused": "3 blocked подряд (01.12 20:52 MSK)",
  "gen_fail": 0,
  "mig_docs_pause": true
 }

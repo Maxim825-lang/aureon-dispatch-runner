@@ -198,9 +198,9 @@
   "at": "01.12 19:37 MSK"
  },
  "limits": {
-  "at": "01.12 19:37 MSK",
-  "p": 80.0,
-  "s": 18.0,
+  "at": "01.12 19:56 MSK",
+  "p": 99.0,
+  "s": 21.0,
   "p_reset": 1796145641,
   "s_reset": 1796665824,
   "p_reset_h": "01.12 20:20 MSK",
@@ -209,8 +209,8 @@
   "plan": "plus",
   "reached": null
  },
- "resume_at": null,
- "blocked_reason": null,
+ "resume_at": "01.12 20:21 MSK",
+ "blocked_reason": "5ч окно 99.0% ≥ 90.0% — ждём сброса 01.12 20:20 MSK",
  "idle": false,
  "consec_blocked": 1,
  "autogen_paused": null,

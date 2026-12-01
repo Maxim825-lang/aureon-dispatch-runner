@@ -258,6 +258,15 @@
    "head": "954cf5d1b24eae7428cd06128015e0477d4cf081",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "02.12 02:10 MSK"
+  },
+  "AUR-F09-W1": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f09-w1",
+   "attempts": 1,
+   "pr": 170,
+   "head": "dd1a52b6b42fa3e8cdba38106eda6625c87ade77",
+   "note": "проверки упали после доработки по ревью",
+   "at": "02.12 02:27 MSK"
   }
  },
  "current": null,
@@ -268,9 +277,9 @@
   "at": "02.12 01:48 MSK"
  },
  "limits": {
-  "at": "02.12 01:48 MSK",
-  "p": 15.0,
-  "s": 38.0,
+  "at": "02.12 02:10 MSK",
+  "p": 43.0,
+  "s": 42.0,
   "p_reset": 1796182611,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 06:36 MSK",
@@ -282,7 +291,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 1,
+ "consec_blocked": 2,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

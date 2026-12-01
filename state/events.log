@@ -217,3 +217,12 @@
 [2026-12-02 02:05:02 MSK] AUR-F04-W1: review r3 PR #169: REJECT H0 M2 L1
 [2026-12-02 02:10:27 MSK] AUR-F04-W1: review r4 PR #169: REJECT H0 M1 L1
 [2026-12-02 02:10:27 MSK] AUR-F04-W1: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-02 02:10:34 MSK] LIMITS: 5h 43.0% (reset 02.12 06:36 MSK), week 42.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-02 02:11:14 MSK] AUTOGEN: queued AUR-F09-W1 (issue #62): Issue #62 [AUR-F09] Управление запусками и подтверждения — реализовать первый срез вехи 1: отдельный экран /approvals с 
+[2026-12-02 02:11:15 MSK] AUR-F09-W1: start on dispatch/aur-f09-w1
+[2026-12-02 02:15:48 MSK] AUR-F09-W1: checks failed, codex fix attempt 1
+[2026-12-02 02:17:34 MSK] AUR-F09-W1: draft PR #170 head dd1a52b6b4
+[2026-12-02 02:17:49 MSK] AUR-F09-W1: review r1 PR #170: REJECT H0 M1 L0
+[2026-12-02 02:21:09 MSK] AUR-F09-W1: checks failed, codex fix attempt 1
+[2026-12-02 02:24:21 MSK] AUR-F09-W1: checks failed, codex fix attempt 2
+[2026-12-02 02:27:05 MSK] AUR-F09-W1: -> blocked: проверки упали после доработки по ревью

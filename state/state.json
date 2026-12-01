@@ -179,6 +179,15 @@
    "head": "771cdb4a50223ace55e91609961429e356a53715",
    "note": "merged d5b7cbfc4c, ревью ACCEPT WITH NOTES",
    "at": "01.12 19:37 MSK"
+  },
+  "AUR-F17-W2": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f17-w2",
+   "attempts": 1,
+   "pr": 162,
+   "head": "7e5121ef238675a2d581314df814c38e07d7bb8f",
+   "note": "проверки упали после доработки по ревью",
+   "at": "01.12 19:56 MSK"
   }
  },
  "current": null,
@@ -189,9 +198,9 @@
   "at": "01.12 19:37 MSK"
  },
  "limits": {
-  "at": "01.12 19:29 MSK",
-  "p": 71.0,
-  "s": 17.0,
+  "at": "01.12 19:37 MSK",
+  "p": 80.0,
+  "s": 18.0,
   "p_reset": 1796145641,
   "s_reset": 1796665824,
   "p_reset_h": "01.12 20:20 MSK",
@@ -203,7 +212,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 0,
+ "consec_blocked": 1,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

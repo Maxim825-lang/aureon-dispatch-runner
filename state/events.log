@@ -1,0 +1,94 @@
+[2026-11-30 09:53:56 MSK] LIMITS: 5h 0.0% (reset 30.11 14:53 MSK), week 27.0% (reset 03.12 22:42 MSK), free resets 3
+[2026-11-30 09:54:09 MSK] LOW-110-QUOTA-EDGE-TESTS: start on dispatch/low-110-quota-edge-tests
+[2026-11-30 09:55:25 MSK] LOW-110-QUOTA-EDGE-TESTS: draft PR #121 head f31308f54d
+[2026-11-30 09:55:43 MSK] LOW-110-QUOTA-EDGE-TESTS: review r1 PR #121: ACCEPT H0 M0 L0
+[2026-11-30 09:55:53 MSK] LOW-110-QUOTA-EDGE-TESTS: MERGED PR #121 as 9cca8c64a9
+[2026-11-30 09:55:53 MSK] LOW-110-QUOTA-EDGE-TESTS: -> done: merged 9cca8c64a9, ревью ACCEPT
+[2026-11-30 10:04:47 MSK] LOW-111-DEMO-ARRAY-PARAM: start on dispatch/low-111-demo-array-param
+[2026-11-30 10:06:11 MSK] LOW-111-DEMO-ARRAY-PARAM: checks failed, codex fix attempt 1
+[2026-11-30 10:07:16 MSK] LOW-111-DEMO-ARRAY-PARAM: draft PR #126 head 86f2cf75df
+[2026-11-30 10:07:36 MSK] LOW-111-DEMO-ARRAY-PARAM: review r1 PR #126: ACCEPT WITH NOTES H0 M0 L1
+[2026-11-30 10:07:46 MSK] LOW-111-DEMO-ARRAY-PARAM: MERGED PR #126 as 3d207e8d06
+[2026-11-30 10:07:46 MSK] LOW-111-DEMO-ARRAY-PARAM: -> done: merged 3d207e8d06, ревью ACCEPT WITH NOTES
+[2026-11-30 10:07:51 MSK] LOW-116-UNKNOWN-SUITE: start on dispatch/low-116-unknown-suite
+[2026-11-30 10:08:57 MSK] LOW-116-UNKNOWN-SUITE: draft PR #128 head 28047b5622
+[2026-11-30 10:09:12 MSK] LOW-116-UNKNOWN-SUITE: review r1 PR #128: ACCEPT H0 M0 L0
+[2026-11-30 10:09:21 MSK] LOW-116-UNKNOWN-SUITE: MERGED PR #128 as 1ed11188d1
+[2026-11-30 10:09:21 MSK] LOW-116-UNKNOWN-SUITE: -> done: merged 1ed11188d1, ревью ACCEPT
+[2026-11-30 10:09:25 MSK] LOW-113-COPY-FIX: start on dispatch/low-113-copy-fix
+[2026-11-30 10:10:38 MSK] LOW-113-COPY-FIX: draft PR #129 head 5d20fe9bb3
+[2026-11-30 10:10:58 MSK] LOW-113-COPY-FIX: review r1 PR #129: ACCEPT WITH NOTES H0 M0 L2
+[2026-11-30 10:11:09 MSK] LOW-113-COPY-FIX: MERGED PR #129 as 431ec1ae53
+[2026-11-30 10:11:09 MSK] LOW-113-COPY-FIX: -> done: merged 431ec1ae53, ревью ACCEPT WITH NOTES
+[2026-11-30 10:11:13 MSK] LOW-114-BLOB-MIME: start on dispatch/low-114-blob-mime
+[2026-11-30 10:12:41 MSK] LOW-114-BLOB-MIME: draft PR #130 head 6afef9c267
+[2026-11-30 10:12:57 MSK] LOW-114-BLOB-MIME: review r1 PR #130: ACCEPT H0 M0 L0
+[2026-11-30 10:13:06 MSK] LOW-114-BLOB-MIME: MERGED PR #130 as 9112953a1b
+[2026-11-30 10:13:06 MSK] LOW-114-BLOB-MIME: -> done: merged 9112953a1b, ревью ACCEPT
+[2026-11-30 10:13:11 MSK] DOC-README-ENV: start on dispatch/doc-readme-env
+[2026-11-30 10:14:26 MSK] DOC-README-ENV: draft PR #131 head e86beffb2c
+[2026-11-30 10:14:44 MSK] DOC-README-ENV: review r1 PR #131: ACCEPT H0 M0 L0
+[2026-11-30 10:14:47 MSK] DOC-README-ENV: -> needs-human-review: ревью ACCEPT; чувствительные файлы: aureon-analytics-web/.env.example
+[2026-11-30 10:14:51 MSK] LOW-111-REDACT-SNAPSHOT: start on dispatch/low-111-redact-snapshot
+[2026-11-30 10:15:48 MSK] queue: removed AUR-F28/F39/F30/F34/F29 (done by Cursor #124,#122,#125,#123,#127)
+[2026-11-30 10:17:11 MSK] LOW-111-REDACT-SNAPSHOT: draft PR #132 head 9e683dc418
+[2026-11-30 10:17:32 MSK] LOW-111-REDACT-SNAPSHOT: review r1 PR #132: REJECT H2 M1 L0
+[2026-11-30 10:19:51 MSK] LOW-111-REDACT-SNAPSHOT: review r2 PR #132: REJECT H3 M0 L0
+[2026-11-30 10:19:51 MSK] LOW-111-REDACT-SNAPSHOT: -> blocked: ревью после доработки: REJECT H3 M0
+[2026-11-30 10:19:55 MSK] PR5-LOW-REDACT-CASE: start on dispatch/pr5-low-redact-case
+[2026-11-30 10:20:54 MSK] PR5-LOW-REDACT-CASE: checks failed, codex fix attempt 1
+[2026-11-30 10:26:59 MSK] PR5-LOW-REDACT-CASE: checks failed, codex fix attempt 2
+[2026-11-30 10:27:40 MSK] PR5-LOW-REDACT-CASE: -> blocked: проверки не прошли после 2 попыток: python3 -m pytest -q tests/test_redact.py
+[2026-11-30 10:27:44 MSK] SEC-SETUP-MCP-PIN: start on dispatch/sec-setup-mcp-pin
+[2026-11-30 10:28:40 MSK] SEC-SETUP-MCP-PIN: draft PR #134 head db6984495a
+[2026-11-30 10:29:02 MSK] SEC-SETUP-MCP-PIN: review r1 PR #134: REJECT H0 M1 L0
+[2026-11-30 10:30:08 MSK] SEC-SETUP-MCP-PIN: review r2 PR #134: ACCEPT WITH NOTES H0 M0 L1
+[2026-11-30 10:30:10 MSK] SEC-SETUP-MCP-PIN: -> needs-human-review: ревью ACCEPT WITH NOTES; чувствительные файлы: .claude/helpers/setup-mcp.sh, .mcp.json
+[2026-11-30 10:30:13 MSK] AUDIT-RECEIPTS: start on dispatch/audit-receipts
+[2026-11-30 10:32:15 MSK] AUDIT-RECEIPTS: checks failed, codex fix attempt 1
+[2026-11-30 10:33:25 MSK] AUDIT-RECEIPTS: checks failed, codex fix attempt 2
+[2026-11-30 10:34:10 MSK] AUDIT-RECEIPTS: -> blocked: проверки не прошли после 2 попыток: ! git status --porcelain --untracked-files=all | awk '{print $NF}' | grep -v '^docs/'
+[2026-11-30 10:34:14 MSK] AUDIT-RECOVERY: start on dispatch/audit-recovery
+[2026-11-30 11:15:01 MSK] AUDIT-RECOVERY: checks failed, codex fix attempt 1
+[2026-11-30 11:15:32 MSK] AUDIT-RECOVERY: checks failed, codex fix attempt 2
+[2026-11-30 11:16:07 MSK] AUDIT-RECOVERY: -> blocked: проверки не прошли после 2 попыток: ! git status --porcelain --untracked-files=all | awk '{print $NF}' | grep -v '^docs/'
+[2026-11-30 11:16:10 MSK] AUDIT-OPERATIONS: start on dispatch/audit-operations
+[2026-11-30 11:17:49 MSK] AUDIT-OPERATIONS: checks failed, codex fix attempt 1
+[2026-11-30 11:18:35 MSK] AUDIT-OPERATIONS: checks failed, codex fix attempt 2
+[2026-11-30 11:19:38 MSK] AUDIT-OPERATIONS: -> blocked: проверки не прошли после 2 попыток: ! git status --porcelain --untracked-files=all | awk '{print $NF}' | grep -v '^docs/'
+[2026-11-30 11:19:42 MSK] AUDIT-EVALS: start on dispatch/audit-evals
+[2026-11-30 11:21:01 MSK] AUDIT-EVALS: draft PR #138 head 1c4d86bc5b
+[2026-11-30 11:22:03 MSK] AUDIT-EVALS: review r1 PR #138: ACCEPT WITH NOTES H0 M0 L1
+[2026-11-30 11:22:12 MSK] AUDIT-EVALS: MERGED PR #138 as a98255622b
+[2026-11-30 11:22:12 MSK] AUDIT-EVALS: -> done: merged a98255622b, ревью ACCEPT WITH NOTES
+[2026-11-30 11:22:13 MSK] queue empty
+[2026-11-30 20:50:13 MSK] LIMITS: redeem earned free reset (бесплатный сброс скоро сгорит) -> {"outcome": "reset"}
+[2026-11-30 20:50:14 MSK] LIMITS: 5h 0.0% (reset 01.12 01:50 MSK), week 0.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-11-30 20:50:17 MSK] AUDIT-RECEIPTS: start on dispatch/audit-receipts
+[2026-11-30 20:52:27 MSK] AUDIT-RECEIPTS: draft PR #139 head 66533807aa
+[2026-11-30 20:53:09 MSK] AUDIT-RECEIPTS: review r1 PR #139: REJECT H0 M1 L1
+[2026-11-30 20:54:35 MSK] AUDIT-RECEIPTS: review r2 PR #139: REJECT H0 M1 L0
+[2026-11-30 20:54:35 MSK] AUDIT-RECEIPTS: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-11-30 20:54:39 MSK] AUDIT-RECOVERY: start on dispatch/audit-recovery
+[2026-11-30 20:56:55 MSK] AUDIT-RECOVERY: draft PR #140 head 92e7d0d3f8
+[2026-11-30 20:57:24 MSK] AUDIT-RECOVERY: review r1 PR #140: REJECT H0 M1 L1
+[2026-11-30 20:58:54 MSK] AUDIT-RECOVERY: review r2 PR #140: REJECT H0 M2 L1
+[2026-11-30 20:58:54 MSK] AUDIT-RECOVERY: -> blocked: ревью после доработки: REJECT H0 M2
+[2026-11-30 20:58:57 MSK] AUDIT-OPERATIONS: start on dispatch/audit-operations
+[2026-11-30 21:00:21 MSK] AUDIT-OPERATIONS: draft PR #141 head 8b791c2490
+[2026-11-30 21:00:58 MSK] AUDIT-OPERATIONS: review r1 PR #141: REJECT H0 M2 L1
+[2026-12-01 09:20:25 MSK] AUDIT-OPERATIONS: review r2 PR #141: REJECT H0 M2 L1
+[2026-12-01 09:20:25 MSK] AUTOGEN: paused after 3 consecutive blocked tasks (снять: autogen_paused=null в state.json)
+[2026-12-01 09:20:25 MSK] AUDIT-OPERATIONS: -> blocked: ревью после доработки: REJECT H0 M2
+[2026-12-01 09:20:26 MSK] LIMITS: 5h 2.0% (reset 01.12 14:18 MSK), week 3.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 09:20:29 MSK] AUR-F33: start on dispatch/aur-f33
+[2026-12-01 09:25:29 MSK] AUR-F33: draft PR #142 head c9d91a8163
+[2026-12-01 09:26:19 MSK] AUR-F33: review r1 PR #142: REJECT H0 M2 L0
+[2026-12-01 13:47:06 MSK] AUR-F33: review r2 PR #142: REJECT H0 M1 L1
+[2026-12-01 13:47:06 MSK] AUR-F33: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-01 13:47:08 MSK] LIMITS: 5h 18.0% (reset 01.12 14:18 MSK), week 5.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 13:47:11 MSK] AUR-F35: start on dispatch/aur-f35
+[2026-12-01 18:22:08 MSK] AUR-F35: draft PR #144 head 06c32a5b35
+[2026-12-01 18:29:03 MSK] AUR-F35: review r1 PR #144: REJECT H0 M3 L0
+[2026-12-01 18:39:21 MSK] AUR-F35: review r2 PR #144: REJECT H0 M3 L1
+[2026-12-01 18:39:21 MSK] AUR-F35: -> blocked: ревью после доработки: REJECT H0 M3

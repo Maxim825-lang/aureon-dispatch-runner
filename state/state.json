@@ -1,0 +1,162 @@
+{
+ "tasks": {
+  "LOW-110-QUOTA-EDGE-TESTS": {
+   "status": "done",
+   "branch": "dispatch/low-110-quota-edge-tests",
+   "attempts": 1,
+   "pr": 121,
+   "head": "f31308f54dbb434a89128ccad787e42abe9d77f0",
+   "note": "merged 9cca8c64a9, ревью ACCEPT",
+   "at": "30.11 09:55 MSK"
+  },
+  "LOW-111-DEMO-ARRAY-PARAM": {
+   "status": "done",
+   "branch": "dispatch/low-111-demo-array-param",
+   "attempts": 1,
+   "pr": 126,
+   "head": "86f2cf75dfd8b3a7e0b654cba09ba5a3747ff053",
+   "note": "merged 3d207e8d06, ревью ACCEPT WITH NOTES",
+   "at": "30.11 10:07 MSK"
+  },
+  "LOW-116-UNKNOWN-SUITE": {
+   "status": "done",
+   "branch": "dispatch/low-116-unknown-suite",
+   "attempts": 1,
+   "pr": 128,
+   "head": "28047b56228b6c8911d55bd79f394b139f63990a",
+   "note": "merged 1ed11188d1, ревью ACCEPT",
+   "at": "30.11 10:09 MSK"
+  },
+  "LOW-113-COPY-FIX": {
+   "status": "done",
+   "branch": "dispatch/low-113-copy-fix",
+   "attempts": 1,
+   "pr": 129,
+   "head": "5d20fe9bb34a58454d689407755170a2a838dfcf",
+   "note": "merged 431ec1ae53, ревью ACCEPT WITH NOTES",
+   "at": "30.11 10:11 MSK"
+  },
+  "LOW-114-BLOB-MIME": {
+   "status": "done",
+   "branch": "dispatch/low-114-blob-mime",
+   "attempts": 1,
+   "pr": 130,
+   "head": "6afef9c2672d18fbfed9e92442364b9f175ae6c1",
+   "note": "merged 9112953a1b, ревью ACCEPT",
+   "at": "30.11 10:13 MSK"
+  },
+  "DOC-README-ENV": {
+   "status": "needs-human-review",
+   "branch": "dispatch/doc-readme-env",
+   "attempts": 1,
+   "pr": 131,
+   "head": "e86beffb2c8ad54b3b9d2851a2ac13f7d217bb03",
+   "note": "ревью ACCEPT; чувствительные файлы: aureon-analytics-web/.env.example",
+   "at": "30.11 10:14 MSK"
+  },
+  "LOW-111-REDACT-SNAPSHOT": {
+   "status": "blocked",
+   "branch": "dispatch/low-111-redact-snapshot",
+   "attempts": 1,
+   "pr": 132,
+   "head": "49a3c78b1b82c6c07cec4aaf513d90d287e9ef22",
+   "note": "ревью после доработки: REJECT H3 M0",
+   "at": "30.11 10:19 MSK"
+  },
+  "PR5-LOW-REDACT-CASE": {
+   "status": "blocked",
+   "branch": "dispatch/pr5-low-redact-case",
+   "attempts": 1,
+   "note": "проверки не прошли после 2 попыток: python3 -m pytest -q tests/test_redact.py",
+   "at": "30.11 10:27 MSK"
+  },
+  "SEC-SETUP-MCP-PIN": {
+   "status": "needs-human-review",
+   "branch": "dispatch/sec-setup-mcp-pin",
+   "attempts": 1,
+   "pr": 134,
+   "head": "6006314832370b64dd04ef670def2ef165ac90f0",
+   "note": "ревью ACCEPT WITH NOTES; чувствительные файлы: .claude/helpers/setup-mcp.sh, .mcp.json",
+   "at": "30.11 10:30 MSK"
+  },
+  "AUDIT-RECEIPTS": {
+   "status": "blocked",
+   "branch": "dispatch/audit-receipts",
+   "attempts": 1,
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "30.11 20:54 MSK",
+   "pr": 139,
+   "head": "f7b862c98a4bea0f294aae38598118aacb31be45"
+  },
+  "AUDIT-RECOVERY": {
+   "status": "blocked",
+   "branch": "dispatch/audit-recovery",
+   "attempts": 1,
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "30.11 20:58 MSK",
+   "pr": 140,
+   "head": "c704a85b4d21b9d35c7bb7bb1e1553d1cb4b4214"
+  },
+  "AUDIT-OPERATIONS": {
+   "status": "blocked",
+   "branch": "dispatch/audit-operations",
+   "attempts": 1,
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "01.12 09:20 MSK",
+   "pr": 141,
+   "head": "47f3a10dad9697c3af6f71bf916754ca53f023b5"
+  },
+  "AUDIT-EVALS": {
+   "status": "done",
+   "branch": "dispatch/audit-evals",
+   "attempts": 1,
+   "pr": 138,
+   "head": "1c4d86bc5b6a87a10e673a3cabdc05ccd3415eec",
+   "note": "merged a98255622b, ревью ACCEPT WITH NOTES",
+   "at": "30.11 11:22 MSK"
+  },
+  "AUR-F33": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f33",
+   "attempts": 1,
+   "pr": 142,
+   "head": "c1d6691e334a2495025c15c3b15c6b4894d5a033",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "01.12 13:47 MSK"
+  },
+  "AUR-F35": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f35",
+   "attempts": 1,
+   "pr": 144,
+   "head": "53b69bd1c18772794162a07598be7077505c6512",
+   "note": "ревью после доработки: REJECT H0 M3",
+   "at": "01.12 18:39 MSK"
+  }
+ },
+ "current": null,
+ "last_done": {
+  "id": "AUDIT-EVALS",
+  "pr": 138,
+  "merge_sha": "a98255622b2825d103cc2e49b39805ea5a7f78a2",
+  "at": "30.11 11:22 MSK"
+ },
+ "limits": {
+  "at": "01.12 13:47 MSK",
+  "p": 18.0,
+  "s": 5.0,
+  "p_reset": 1796123936,
+  "s_reset": 1796665824,
+  "p_reset_h": "01.12 14:18 MSK",
+  "s_reset_h": "07.12 20:50 MSK",
+  "credits": 2,
+  "plan": "plus",
+  "reached": null
+ },
+ "resume_at": null,
+ "blocked_reason": null,
+ "idle": false,
+ "consec_blocked": 5,
+ "autogen_paused": "3 blocked подряд (01.12 09:20 MSK)",
+ "gen_fail": 0
+}

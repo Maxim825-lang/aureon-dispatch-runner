@@ -190,3 +190,10 @@
 [2026-12-01 22:29:25 MSK] AUR-F03-W1: review r2 PR #166: ACCEPT WITH NOTES H0 M0 L1
 [2026-12-01 22:29:32 MSK] AUR-F03-W1: MERGED PR #166 as e51586afb7
 [2026-12-01 22:29:32 MSK] AUR-F03-W1: -> done: merged e51586afb7, ревью ACCEPT WITH NOTES
+[2026-12-01 22:29:39 MSK] LIMITS: 5h 85.0% (reset 02.12 01:26 MSK), week 34.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 22:30:24 MSK] AUTOGEN: queued AUR-F02-W1 (issue #55): Issue #55 [AUR-F02] Dashboard платформы — заменить редирект с главной страницы консоли на обзор проектов с последним зап
+[2026-12-01 22:30:24 MSK] AUR-F02-W1: start on dispatch/aur-f02-w1
+[2026-12-01 22:35:22 MSK] AUR-F02-W1: draft PR #167 head 3c421a450a
+[2026-12-01 22:35:41 MSK] AUR-F02-W1: review r1 PR #167: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-01 22:35:48 MSK] AUR-F02-W1: MERGED PR #167 as fd394b8320
+[2026-12-01 22:35:48 MSK] AUR-F02-W1: -> done: merged fd394b8320, ревью ACCEPT WITH NOTES

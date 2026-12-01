@@ -160,3 +160,5 @@
 [2026-12-01 20:52:39 MSK] AUR-F19-W2: review r2 PR #164: REJECT H0 M1 L0
 [2026-12-01 20:52:39 MSK] AUTOGEN: paused after 3 consecutive blocked tasks (снять: autogen_paused=null в state.json)
 [2026-12-01 20:52:39 MSK] AUR-F19-W2: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-01 20:52:45 MSK] LIMITS: 5h 30.0% (reset 02.12 01:26 MSK), week 26.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-01 20:52:45 MSK] queue empty; autogen paused: 3 blocked подряд (01.12 20:52 MSK)

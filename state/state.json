@@ -216,9 +216,9 @@
   "at": "01.12 19:37 MSK"
  },
  "limits": {
-  "at": "01.12 20:42 MSK",
-  "p": 18.0,
-  "s": 24.0,
+  "at": "01.12 20:52 MSK",
+  "p": 30.0,
+  "s": 26.0,
   "p_reset": 1796164006,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 01:26 MSK",
@@ -229,7 +229,7 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": false,
+ "idle": true,
  "consec_blocked": 3,
  "autogen_paused": "3 blocked подряд (01.12 20:52 MSK)",
  "gen_fail": 0,

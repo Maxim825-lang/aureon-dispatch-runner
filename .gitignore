@@ -1,0 +1,4 @@
+*.json.plain
+auth.json
+logs/
+__pycache__/

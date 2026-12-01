@@ -244,3 +244,5 @@
 [2026-12-02 02:39:55 MSK] AUR-C07-TEST-TIMEOUT: review r3 PR #172: REJECT H2 M1 L0
 [2026-12-02 02:41:44 MSK] AUR-C07-TEST-TIMEOUT: review r4 PR #172: REJECT H1 M1 L0
 [2026-12-02 02:41:44 MSK] AUR-C07-TEST-TIMEOUT: -> blocked: ревью после доработки: REJECT H1 M1
+[2026-12-02 02:42:25 MSK] AUTOGEN: rejected (issue #56 уже done/in_progress/в очереди); fail #1
+[2026-12-02 02:42:25 MSK] queue empty; autogen gave nothing

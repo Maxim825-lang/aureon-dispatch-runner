@@ -267,6 +267,15 @@
    "head": "dd1a52b6b42fa3e8cdba38106eda6625c87ade77",
    "note": "проверки упали после доработки по ревью",
    "at": "02.12 02:27 MSK"
+  },
+  "AUR-Q02-SMOKE-PLAN": {
+   "status": "blocked",
+   "branch": "dispatch/aur-q02-smoke-plan",
+   "attempts": 1,
+   "pr": 171,
+   "head": "e20ba206bf6bd7ab9e629400c81b1ae0ccafb4ec",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "02.12 02:34 MSK"
   }
  },
  "current": null,
@@ -277,9 +286,9 @@
   "at": "02.12 01:48 MSK"
  },
  "limits": {
-  "at": "02.12 02:10 MSK",
-  "p": 43.0,
-  "s": 42.0,
+  "at": "02.12 02:27 MSK",
+  "p": 63.0,
+  "s": 45.0,
   "p_reset": 1796182611,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 06:36 MSK",

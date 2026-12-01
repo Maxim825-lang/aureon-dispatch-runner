@@ -226,3 +226,12 @@
 [2026-12-02 02:21:09 MSK] AUR-F09-W1: checks failed, codex fix attempt 1
 [2026-12-02 02:24:21 MSK] AUR-F09-W1: checks failed, codex fix attempt 2
 [2026-12-02 02:27:05 MSK] AUR-F09-W1: -> blocked: проверки упали после доработки по ревью
+[2026-12-02 02:27:12 MSK] LIMITS: 5h 63.0% (reset 02.12 06:36 MSK), week 45.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-02 02:27:49 MSK] AUTOGEN: queued AUR-Q02-SMOKE-PLAN (issue #50): Issue #50 [AUR-Q02] Playwright-тесты веб-платформы — подготовить план первого браузерного smoke-набора для /dashboard, /
+[2026-12-02 02:27:50 MSK] AUR-Q02-SMOKE-PLAN: start on dispatch/aur-q02-smoke-plan
+[2026-12-02 02:29:31 MSK] AUR-Q02-SMOKE-PLAN: draft PR #171 head 6e212883fe
+[2026-12-02 02:30:04 MSK] AUR-Q02-SMOKE-PLAN: review r1 PR #171: REJECT H0 M1 L1
+[2026-12-02 02:31:41 MSK] AUR-Q02-SMOKE-PLAN: review r2 PR #171: REJECT H0 M1 L0
+[2026-12-02 02:33:04 MSK] AUR-Q02-SMOKE-PLAN: review r3 PR #171: REJECT H0 M1 L0
+[2026-12-02 02:34:26 MSK] AUR-Q02-SMOKE-PLAN: review r4 PR #171: REJECT H0 M1 L0
+[2026-12-02 02:34:26 MSK] AUR-Q02-SMOKE-PLAN: -> blocked: ревью после доработки: REJECT H0 M1

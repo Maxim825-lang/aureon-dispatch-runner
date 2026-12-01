@@ -235,3 +235,12 @@
 [2026-12-02 02:33:04 MSK] AUR-Q02-SMOKE-PLAN: review r3 PR #171: REJECT H0 M1 L0
 [2026-12-02 02:34:26 MSK] AUR-Q02-SMOKE-PLAN: review r4 PR #171: REJECT H0 M1 L0
 [2026-12-02 02:34:26 MSK] AUR-Q02-SMOKE-PLAN: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-02 02:35:07 MSK] LIMITS: 5h 75.0% (reset 02.12 06:36 MSK), week 47.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-02 02:35:53 MSK] AUTOGEN: queued AUR-C07-TEST-TIMEOUT (issue #24): Issue #24 [AUR-C07] Сервис запуска тестов — доработать существующий run_tests, чтобы таймаут фиксировался как завершивши
+[2026-12-02 02:35:53 MSK] AUR-C07-TEST-TIMEOUT: start on dispatch/aur-c07-test-timeout
+[2026-12-02 02:36:55 MSK] AUR-C07-TEST-TIMEOUT: draft PR #172 head 4b8980de12
+[2026-12-02 02:37:18 MSK] AUR-C07-TEST-TIMEOUT: review r1 PR #172: REJECT H0 M1 L0
+[2026-12-02 02:38:30 MSK] AUR-C07-TEST-TIMEOUT: review r2 PR #172: REJECT H0 M2 L0
+[2026-12-02 02:39:55 MSK] AUR-C07-TEST-TIMEOUT: review r3 PR #172: REJECT H2 M1 L0
+[2026-12-02 02:41:44 MSK] AUR-C07-TEST-TIMEOUT: review r4 PR #172: REJECT H1 M1 L0
+[2026-12-02 02:41:44 MSK] AUR-C07-TEST-TIMEOUT: -> blocked: ревью после доработки: REJECT H1 M1

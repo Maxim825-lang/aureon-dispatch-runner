@@ -206,18 +206,27 @@
    "head": "7eafa7744b024ef79729d7beda60ec11fbf10884",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "01.12 20:52 MSK"
+  },
+  "AUR-F07-W1": {
+   "status": "done",
+   "branch": "dispatch/aur-f07-w1",
+   "attempts": 1,
+   "pr": 165,
+   "head": "56dd83cf0a8797a33eba4e77d6637d4562015a4b",
+   "note": "merged 8215717940, ревью ACCEPT WITH NOTES",
+   "at": "01.12 22:08 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-F18-W2",
-  "pr": 161,
-  "merge_sha": "d5b7cbfc4cb59d69002e339040c77ffbcc11ebf4",
-  "at": "01.12 19:37 MSK"
+  "id": "AUR-F07-W1",
+  "pr": 165,
+  "merge_sha": "821571794072d64300392d371bf0878f97f376fe",
+  "at": "01.12 22:08 MSK"
  },
  "limits": {
-  "at": "01.12 20:52 MSK",
-  "p": 30.0,
+  "at": "01.12 21:44 MSK",
+  "p": 33.0,
   "s": 26.0,
   "p_reset": 1796164006,
   "s_reset": 1796665824,
@@ -229,9 +238,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
- "consec_blocked": 3,
- "autogen_paused": "3 blocked подряд (01.12 20:52 MSK)",
+ "idle": false,
+ "consec_blocked": 0,
+ "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true
 }

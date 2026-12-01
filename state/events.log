@@ -162,3 +162,16 @@
 [2026-12-01 20:52:39 MSK] AUR-F19-W2: -> blocked: ревью после доработки: REJECT H0 M1
 [2026-12-01 20:52:45 MSK] LIMITS: 5h 30.0% (reset 02.12 01:26 MSK), week 26.0% (reset 07.12 20:50 MSK), free resets 2
 [2026-12-01 20:52:45 MSK] queue empty; autogen paused: 3 blocked подряд (01.12 20:52 MSK)
+[2026-12-01 21:44:44 MSK] AUTOGEN: unpaused (docs-blocked no longer counted)
+[2026-12-01 21:44:44 MSK] CONTROL: autogen_paused=None
+[2026-12-01 21:45:26 MSK] AUTOGEN: queued AUR-F07-W1 (issue #60): Issue #60 [AUR-F07] Логи и история запусков — реализовать на /runs первый этап на типизированных демоданных: историю зап
+[2026-12-01 21:45:27 MSK] AUR-F07-W1: start on dispatch/aur-f07-w1
+[2026-12-01 21:51:14 MSK] AUR-F07-W1: checks failed, codex fix attempt 1
+[2026-12-01 21:52:37 MSK] AUR-F07-W1: draft PR #165 head 4ae1e7272f
+[2026-12-01 21:53:10 MSK] AUR-F07-W1: review r1 PR #165: REJECT H0 M1 L2
+[2026-12-01 21:57:21 MSK] AUR-F07-W1: checks failed, codex fix attempt 1
+[2026-12-01 22:00:32 MSK] AUR-F07-W1: review r2 PR #165: REJECT H0 M1 L1
+[2026-12-01 22:03:51 MSK] AUR-F07-W1: review r3 PR #165: REJECT H0 M1 L1
+[2026-12-01 22:08:23 MSK] AUR-F07-W1: review r4 PR #165: ACCEPT WITH NOTES H0 M0 L2
+[2026-12-01 22:08:30 MSK] AUR-F07-W1: MERGED PR #165 as 8215717940
+[2026-12-01 22:08:30 MSK] AUR-F07-W1: -> done: merged 8215717940, ревью ACCEPT WITH NOTES

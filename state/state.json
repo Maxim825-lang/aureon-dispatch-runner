@@ -188,6 +188,15 @@
    "head": "7e5121ef238675a2d581314df814c38e07d7bb8f",
    "note": "проверки упали после доработки по ревью",
    "at": "01.12 19:56 MSK"
+  },
+  "AUR-F08-W1": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f08-w1",
+   "attempts": 1,
+   "pr": 163,
+   "head": "6186cbeb0f95459c991ec618f5fdc6a4854b029f",
+   "note": "проверки упали после доработки по ревью",
+   "at": "01.12 20:42 MSK"
   }
  },
  "current": null,
@@ -198,21 +207,21 @@
   "at": "01.12 19:37 MSK"
  },
  "limits": {
-  "at": "01.12 20:16 MSK",
-  "p": 99.0,
+  "at": "01.12 20:26 MSK",
+  "p": 0.0,
   "s": 21.0,
-  "p_reset": 1796145641,
+  "p_reset": 1796163998,
   "s_reset": 1796665824,
-  "p_reset_h": "01.12 20:20 MSK",
+  "p_reset_h": "02.12 01:26 MSK",
   "s_reset_h": "07.12 20:50 MSK",
   "credits": 2,
   "plan": "plus",
   "reached": null
  },
- "resume_at": "01.12 20:21 MSK",
- "blocked_reason": "5ч окно 99.0% ≥ 90.0% — ждём сброса 01.12 20:20 MSK",
+ "resume_at": null,
+ "blocked_reason": null,
  "idle": false,
- "consec_blocked": 1,
+ "consec_blocked": 2,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

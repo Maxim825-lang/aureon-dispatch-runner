@@ -474,6 +474,15 @@
    "head": "c0571a001aabffa8571c26327b671b51f2c17c90",
    "note": "merged 79876cc652, ревью ACCEPT",
    "at": "02.12 13:11 MSK"
+  },
+  "AUR-B09-PATCH-PREVIEW": {
+   "status": "blocked",
+   "branch": "dispatch/aur-b09-patch-preview",
+   "attempts": 1,
+   "pr": 194,
+   "head": "f82730c24294faae7d5ae656762ca965048e473c",
+   "note": "ревью после доработки: REJECT H2 M1",
+   "at": "02.12 13:22 MSK"
   }
  },
  "current": null,
@@ -484,9 +493,9 @@
   "at": "02.12 13:11 MSK"
  },
  "limits": {
-  "at": "02.12 13:09 MSK",
-  "p": 19.0,
-  "s": 17.0,
+  "at": "02.12 13:11 MSK",
+  "p": 23.0,
+  "s": 18.0,
   "p_reset": 1796223310,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 17:55 MSK",
@@ -498,7 +507,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 0,
+ "consec_blocked": 1,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

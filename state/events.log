@@ -454,3 +454,10 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 13:51:44 MSK] AUR-B05-RUN-MAPPING: review r3 PR #198: REJECT H0 M1 L0
 [2026-12-02 13:52:50 MSK] AUR-B05-RUN-MAPPING: review r4 PR #198: REJECT H0 M1 L1
 [2026-12-02 13:52:50 MSK] AUR-B05-RUN-MAPPING: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-02 13:52:53 MSK] LIMITS: 5h 76.0% (reset 02.12 17:55 MSK), week 26.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 13:53:29 MSK] AUTOGEN: queued AUR-B14-QUOTA-READ-CONTRACT (issue #39): Issue #39 [AUR-B14] Лимиты использования — описать в docs/ первый срез серверного контракта чтения квот для карточек AUR
+[2026-12-02 13:53:30 MSK] AUR-B14-QUOTA-READ-CONTRACT: start on dispatch/aur-b14-quota-read-contract
+[2026-12-02 13:55:01 MSK] AUR-B14-QUOTA-READ-CONTRACT: draft PR #199 head 5ecdef7e8a
+[2026-12-02 13:55:19 MSK] AUR-B14-QUOTA-READ-CONTRACT: review r1 PR #199: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-02 13:55:26 MSK] AUR-B14-QUOTA-READ-CONTRACT: MERGED PR #199 as fd46c57358
+[2026-12-02 13:55:26 MSK] AUR-B14-QUOTA-READ-CONTRACT: -> done: merged fd46c57358, ревью ACCEPT WITH NOTES

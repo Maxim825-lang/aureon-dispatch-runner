@@ -510,19 +510,28 @@
    "head": "dc8ac72d5077a5ed2b2e01bf45d389cb9de5b324",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "02.12 13:52 MSK"
+  },
+  "AUR-B14-QUOTA-READ-CONTRACT": {
+   "status": "done",
+   "branch": "dispatch/aur-b14-quota-read-contract",
+   "attempts": 1,
+   "pr": 199,
+   "head": "5ecdef7e8aa6e615feb766786855ca941e51bede",
+   "note": "merged fd46c57358, ревью ACCEPT WITH NOTES",
+   "at": "02.12 13:55 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-G01-WORKFLOW-GRAPH",
-  "pr": 193,
-  "merge_sha": "79876cc65274c62d08045f19c430694e867a1b9b",
-  "at": "02.12 13:11 MSK"
+  "id": "AUR-B14-QUOTA-READ-CONTRACT",
+  "pr": 199,
+  "merge_sha": "fd46c5735843f20d18656a1dc8d827d553672fa4",
+  "at": "02.12 13:55 MSK"
  },
  "limits": {
-  "at": "02.12 13:45 MSK",
-  "p": 65.0,
-  "s": 24.0,
+  "at": "02.12 13:52 MSK",
+  "p": 76.0,
+  "s": 26.0,
   "p_reset": 1796223310,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 17:55 MSK",
@@ -534,7 +543,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 1,
+ "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

@@ -294,6 +294,15 @@
    "head": "ca4cef26eec50138a5bdcab83128bcdef5e22be5",
    "note": "ревью после доработки: REJECT H0 M3",
    "at": "02.12 03:02 MSK"
+  },
+  "AUR-C03-RUN-DEADLINE": {
+   "status": "blocked",
+   "branch": "dispatch/aur-c03-run-deadline",
+   "attempts": 1,
+   "pr": 174,
+   "head": "154826a8258ee522d7d9b5a26e5dec441a615c9c",
+   "note": "ревью после доработки: REJECT H1 M1",
+   "at": "02.12 06:51 MSK"
   }
  },
  "current": null,
@@ -304,21 +313,21 @@
   "at": "02.12 01:48 MSK"
  },
  "limits": {
-  "at": "02.12 06:33 MSK",
-  "p": 98.0,
+  "at": "02.12 06:43 MSK",
+  "p": 0.0,
   "s": 51.0,
-  "p_reset": 1796182611,
+  "p_reset": 1796201035,
   "s_reset": 1796665824,
-  "p_reset_h": "02.12 06:36 MSK",
+  "p_reset_h": "02.12 11:43 MSK",
   "s_reset_h": "07.12 20:50 MSK",
   "credits": 2,
   "plan": "plus",
   "reached": null
  },
- "resume_at": "02.12 06:37 MSK",
- "blocked_reason": "5ч окно 98.0% ≥ 90.0% — ждём сброса 02.12 06:36 MSK",
+ "resume_at": null,
+ "blocked_reason": null,
  "idle": false,
- "consec_blocked": 3,
+ "consec_blocked": 4,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

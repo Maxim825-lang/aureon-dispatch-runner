@@ -255,3 +255,12 @@
 [2026-12-02 03:02:54 MSK] AUR-A02-TASKS-CONTRACT: review r4 PR #173: REJECT H0 M3 L1
 [2026-12-02 03:02:54 MSK] AUR-A02-TASKS-CONTRACT: -> blocked: ревью после доработки: REJECT H0 M3
 [2026-12-02 03:02:56 MSK] PAUSE: 5ч окно 98.0% ≥ 90.0% — ждём сброса 02.12 06:36 MSK
+[2026-12-02 06:43:55 MSK] LIMITS: 5h 0.0% (reset 02.12 11:43 MSK), week 51.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-02 06:44:42 MSK] AUTOGEN: queued AUR-C03-RUN-DEADLINE (issue #20): Issue #20 [AUR-C03] Соблюдение бюджета времени — в CodeAgentEngine отсчитывать единый монотонный дедлайн до запуска конт
+[2026-12-02 06:44:43 MSK] AUR-C03-RUN-DEADLINE: start on dispatch/aur-c03-run-deadline
+[2026-12-02 06:46:17 MSK] AUR-C03-RUN-DEADLINE: draft PR #174 head bd04811bb6
+[2026-12-02 06:46:40 MSK] AUR-C03-RUN-DEADLINE: review r1 PR #174: REJECT H1 M1 L0
+[2026-12-02 06:48:35 MSK] AUR-C03-RUN-DEADLINE: review r2 PR #174: REJECT H1 M1 L0
+[2026-12-02 06:49:56 MSK] AUR-C03-RUN-DEADLINE: review r3 PR #174: REJECT H1 M1 L0
+[2026-12-02 06:51:14 MSK] AUR-C03-RUN-DEADLINE: review r4 PR #174: REJECT H1 M1 L1
+[2026-12-02 06:51:14 MSK] AUR-C03-RUN-DEADLINE: -> blocked: ревью после доработки: REJECT H1 M1

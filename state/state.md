@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 02.12 08:03 MSK_
+_обновлено 02.12 08:06 MSK_
 
 **Текущая задача:** —
-**Последняя готовая:** AUR-C04-OFFLINE-BASELINE → PR #180, merge `b0a491b9ba` (02.12 07:39 MSK)
-**Codex лимиты (02.12 07:52 MSK):** 5ч 10.0% (сброс 02.12 12:45 MSK), неделя 2.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
+**Последняя готовая:** AUR-G03-PLANNER-INPUT → PR #183, merge `858c18babd` (02.12 08:06 MSK)
+**Codex лимиты (02.12 08:03 MSK):** 5ч 28.0% (сброс 02.12 12:45 MSK), неделя 4.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -50,5 +50,6 @@ _обновлено 02.12 08:03 MSK_
 | AUR-C04-OFFLINE-BASELINE | done | #180 | merged b0a491b9ba, ревью ACCEPT WITH NOTES |
 | AUR-Q04-LOCAL-PILOT-PLAN | blocked | #181 | ревью после доработки: REJECT H0 M2 |
 | AUR-C06-TASK-SSE | blocked | #182 | ревью после доработки: REJECT H0 M2 |
+| AUR-G03-PLANNER-INPUT | done | #183 | merged 858c18babd, ревью ACCEPT WITH NOTES |
 
 Журнал событий: events.log

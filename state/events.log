@@ -328,3 +328,10 @@
 [2026-12-02 08:01:02 MSK] AUR-C06-TASK-SSE: review r3 PR #182: REJECT H0 M3 L0
 [2026-12-02 08:03:46 MSK] AUR-C06-TASK-SSE: review r4 PR #182: REJECT H0 M2 L0
 [2026-12-02 08:03:46 MSK] AUR-C06-TASK-SSE: -> blocked: ревью после доработки: REJECT H0 M2
+[2026-12-02 08:03:49 MSK] LIMITS: 5h 28.0% (reset 02.12 12:45 MSK), week 4.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 08:04:34 MSK] AUTOGEN: queued AUR-G03-PLANNER-INPUT (issue #47): Issue #47 [AUR-G03] Требования проекта как вход планировщика — добавить в существующий Python-пайплайн опциональный типи
+[2026-12-02 08:04:34 MSK] AUR-G03-PLANNER-INPUT: start on dispatch/aur-g03-planner-input
+[2026-12-02 08:06:24 MSK] AUR-G03-PLANNER-INPUT: draft PR #183 head 73c2159731
+[2026-12-02 08:06:49 MSK] AUR-G03-PLANNER-INPUT: review r1 PR #183: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-02 08:06:56 MSK] AUR-G03-PLANNER-INPUT: MERGED PR #183 as 858c18babd
+[2026-12-02 08:06:56 MSK] AUR-G03-PLANNER-INPUT: -> done: merged 858c18babd, ревью ACCEPT WITH NOTES

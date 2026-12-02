@@ -375,21 +375,30 @@
    "head": "882592910cd764ffa32f78505434fb22d3802f50",
    "note": "ревью после доработки: REJECT H0 M2",
    "at": "02.12 08:03 MSK"
+  },
+  "AUR-G03-PLANNER-INPUT": {
+   "status": "done",
+   "branch": "dispatch/aur-g03-planner-input",
+   "attempts": 1,
+   "pr": 183,
+   "head": "73c2159731b0db14bae2b9953f57a959316ff5d2",
+   "note": "merged 858c18babd, ревью ACCEPT WITH NOTES",
+   "at": "02.12 08:06 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-C04-OFFLINE-BASELINE",
-  "pr": 180,
-  "merge_sha": "b0a491b9ba2f61ce44facf23719bcabe77e4acc5",
-  "at": "02.12 07:39 MSK"
+  "id": "AUR-G03-PLANNER-INPUT",
+  "pr": 183,
+  "merge_sha": "858c18babd5f819e6e13f4a6a935dd420d1d0a8c",
+  "at": "02.12 08:06 MSK"
  },
  "limits": {
-  "at": "02.12 07:52 MSK",
-  "p": 10.0,
-  "s": 2.0,
-  "p_reset": 1796204736,
-  "s_reset": 1796791536,
+  "at": "02.12 08:03 MSK",
+  "p": 28.0,
+  "s": 4.0,
+  "p_reset": 1796204737,
+  "s_reset": 1796791537,
   "p_reset_h": "02.12 12:45 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,
@@ -399,7 +408,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 1,
+ "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

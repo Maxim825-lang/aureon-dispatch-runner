@@ -494,3 +494,5 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 18:21:15 MSK] AUR-B13-PROVIDER-HEALTH-CONTRACT: review r2 PR #203: ACCEPT H0 M0 L0
 [2026-12-02 18:21:24 MSK] AUR-B13-PROVIDER-HEALTH-CONTRACT: MERGED PR #203 as c00dd6e5ab
 [2026-12-02 18:21:24 MSK] AUR-B13-PROVIDER-HEALTH-CONTRACT: -> done: merged c00dd6e5ab, ревью ACCEPT
+[2026-12-02 18:22:29 MSK] AUTOGEN: rejected (пересекается с открытым PR #141); fail #1
+[2026-12-02 18:22:29 MSK] queue empty; autogen gave nothing

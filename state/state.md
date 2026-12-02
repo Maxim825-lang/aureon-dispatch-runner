@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 02.12 08:50 MSK_
+_обновлено 02.12 08:53 MSK_
 
 **Текущая задача:** —
-**Последняя готовая:** AUR-B18-TEMPLATE-CATALOG → PR #187, merge `d89e5ec7cd` (02.12 08:50 MSK)
-**Codex лимиты (02.12 08:47 MSK):** 5ч 69.0% (сброс 02.12 12:45 MSK), неделя 11.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
+**Последняя готовая:** AUR-B17-RUN-SUMMARY → PR #188, merge `40ff3b213c` (02.12 08:53 MSK)
+**Codex лимиты (02.12 08:50 MSK):** 5ч 72.0% (сброс 02.12 12:45 MSK), неделя 11.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -55,5 +55,6 @@ _обновлено 02.12 08:50 MSK_
 | AUR-Q01-CODEAGENT-E2E | done | #185 | merged 0c1f8ab238, ревью ACCEPT WITH NOTES |
 | AUR-F00-W1-TOAST | done | #186 | merged aa5b203417, ревью ACCEPT WITH NOTES |
 | AUR-B18-TEMPLATE-CATALOG | done | #187 | merged d89e5ec7cd, ревью ACCEPT WITH NOTES |
+| AUR-B17-RUN-SUMMARY | done | #188 | merged 40ff3b213c, ревью ACCEPT |
 
 Журнал событий: events.log

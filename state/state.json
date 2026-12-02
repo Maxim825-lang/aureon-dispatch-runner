@@ -447,6 +447,15 @@
    "head": "1e64f3c1549e0dfe334e2f56f49a24141d2dce36",
    "note": "merged cb5c568e99, ревью ACCEPT",
    "at": "02.12 09:03 MSK"
+  },
+  "AUR-B06-AGENTS-CONTRACT": {
+   "status": "blocked",
+   "branch": "dispatch/aur-b06-agents-contract",
+   "attempts": 1,
+   "pr": 191,
+   "head": "7129e2a0115933f1b83b520ace664e249b942e39",
+   "note": "ревью после доработки: REJECT H0 M3",
+   "at": "02.12 13:02 MSK"
   }
  },
  "current": null,
@@ -457,19 +466,19 @@
   "at": "02.12 09:03 MSK"
  },
  "limits": {
-  "at": "02.12 12:44 MSK",
-  "p": 91.0,
+  "at": "02.12 12:55 MSK",
+  "p": 0.0,
   "s": 14.0,
-  "p_reset": 1796204736,
+  "p_reset": 1796223300,
   "s_reset": 1796791536,
-  "p_reset_h": "02.12 12:45 MSK",
+  "p_reset_h": "02.12 17:55 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,
   "plan": "plus",
   "reached": null
  },
- "resume_at": "02.12 12:46 MSK",
- "blocked_reason": "5ч окно 91.0% ≥ 90.0% — ждём сброса 02.12 12:45 MSK",
+ "resume_at": null,
+ "blocked_reason": null,
  "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,

@@ -501,6 +501,15 @@
    "head": "2a810c7e2262844b3663d5ee4fa842c8b07ccbef",
    "note": "ревью после доработки: REJECT H0 M2",
    "at": "02.12 13:45 MSK"
+  },
+  "AUR-B05-RUN-MAPPING": {
+   "status": "blocked",
+   "branch": "dispatch/aur-b05-run-mapping",
+   "attempts": 1,
+   "pr": 198,
+   "head": "dc8ac72d5077a5ed2b2e01bf45d389cb9de5b324",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "02.12 13:52 MSK"
   }
  },
  "current": null,
@@ -511,11 +520,11 @@
   "at": "02.12 13:11 MSK"
  },
  "limits": {
-  "at": "02.12 13:38 MSK",
-  "p": 54.0,
-  "s": 23.0,
+  "at": "02.12 13:45 MSK",
+  "p": 65.0,
+  "s": 24.0,
   "p_reset": 1796223310,
-  "s_reset": 1796791537,
+  "s_reset": 1796791536,
   "p_reset_h": "02.12 17:55 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,

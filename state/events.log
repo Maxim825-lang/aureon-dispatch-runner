@@ -445,3 +445,12 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 13:44:33 MSK] AUR-G02-READINESS: review r3 PR #197: REJECT H0 M2 L0
 [2026-12-02 13:45:51 MSK] AUR-G02-READINESS: review r4 PR #197: REJECT H0 M2 L0
 [2026-12-02 13:45:51 MSK] AUR-G02-READINESS: -> blocked: ревью после доработки: REJECT H0 M2
+[2026-12-02 13:45:54 MSK] LIMITS: 5h 65.0% (reset 02.12 17:55 MSK), week 24.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 13:46:32 MSK] AUTOGEN: queued AUR-B05-RUN-MAPPING (issue #30): Issue #30 [AUR-B05] Интеграция CORE v0.3 с API платформы — описать, как запуск проекта связывается с задачей Control Pla
+[2026-12-02 13:46:33 MSK] AUR-B05-RUN-MAPPING: start on dispatch/aur-b05-run-mapping
+[2026-12-02 13:48:38 MSK] AUR-B05-RUN-MAPPING: draft PR #198 head e0cfc80a3c
+[2026-12-02 13:49:13 MSK] AUR-B05-RUN-MAPPING: review r1 PR #198: REJECT H0 M2 L1
+[2026-12-02 13:50:34 MSK] AUR-B05-RUN-MAPPING: review r2 PR #198: REJECT H0 M2 L1
+[2026-12-02 13:51:44 MSK] AUR-B05-RUN-MAPPING: review r3 PR #198: REJECT H0 M1 L0
+[2026-12-02 13:52:50 MSK] AUR-B05-RUN-MAPPING: review r4 PR #198: REJECT H0 M1 L1
+[2026-12-02 13:52:50 MSK] AUR-B05-RUN-MAPPING: -> blocked: ревью после доработки: REJECT H0 M1

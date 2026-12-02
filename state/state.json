@@ -384,18 +384,27 @@
    "head": "73c2159731b0db14bae2b9953f57a959316ff5d2",
    "note": "merged 858c18babd, ревью ACCEPT WITH NOTES",
    "at": "02.12 08:06 MSK"
+  },
+  "AUR-B03-PROJECTS-CONTRACT": {
+   "status": "done",
+   "branch": "dispatch/aur-b03-projects-contract",
+   "attempts": 1,
+   "pr": 184,
+   "head": "09b6f26e1215453fc30d7997b567d10f29304da3",
+   "note": "merged 422c3d8252, ревью ACCEPT WITH NOTES",
+   "at": "02.12 08:21 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-G03-PLANNER-INPUT",
-  "pr": 183,
-  "merge_sha": "858c18babd5f819e6e13f4a6a935dd420d1d0a8c",
-  "at": "02.12 08:06 MSK"
+  "id": "AUR-B03-PROJECTS-CONTRACT",
+  "pr": 184,
+  "merge_sha": "422c3d82529e70839f82126bcf53fffe09d7bc21",
+  "at": "02.12 08:21 MSK"
  },
  "limits": {
-  "at": "02.12 08:06 MSK",
-  "p": 33.0,
+  "at": "02.12 08:17 MSK",
+  "p": 34.0,
   "s": 5.0,
   "p_reset": 1796204736,
   "s_reset": 1796791536,
@@ -407,9 +416,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
+ "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 1,
+ "gen_fail": 0,
  "mig_docs_pause": true
 }

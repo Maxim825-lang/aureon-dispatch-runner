@@ -366,6 +366,15 @@
    "head": "631bad4461869f0b46677b94b47a9a18b702a513",
    "note": "ревью после доработки: REJECT H0 M2",
    "at": "02.12 07:52 MSK"
+  },
+  "AUR-C06-TASK-SSE": {
+   "status": "blocked",
+   "branch": "dispatch/aur-c06-task-sse",
+   "attempts": 1,
+   "pr": 182,
+   "head": "882592910cd764ffa32f78505434fb22d3802f50",
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "02.12 08:03 MSK"
   }
  },
  "current": null,
@@ -376,13 +385,13 @@
   "at": "02.12 07:39 MSK"
  },
  "limits": {
-  "at": "02.12 07:39 MSK",
-  "p": 71.0,
-  "s": 62.0,
-  "p_reset": 1796201042,
-  "s_reset": 1796665824,
-  "p_reset_h": "02.12 11:44 MSK",
-  "s_reset_h": "07.12 20:50 MSK",
+  "at": "02.12 07:52 MSK",
+  "p": 10.0,
+  "s": 2.0,
+  "p_reset": 1796204736,
+  "s_reset": 1796791536,
+  "p_reset_h": "02.12 12:45 MSK",
+  "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,
   "plan": "plus",
   "reached": null
@@ -390,7 +399,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 0,
+ "consec_blocked": 1,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

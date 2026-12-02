@@ -319,3 +319,12 @@
 [2026-12-02 07:49:56 MSK] AUR-Q04-LOCAL-PILOT-PLAN: review r3 PR #181: REJECT H0 M3 L0
 [2026-12-02 07:52:38 MSK] AUR-Q04-LOCAL-PILOT-PLAN: review r4 PR #181: REJECT H0 M2 L1
 [2026-12-02 07:52:38 MSK] AUR-Q04-LOCAL-PILOT-PLAN: -> blocked: ревью после доработки: REJECT H0 M2
+[2026-12-02 07:52:40 MSK] LIMITS: 5h 10.0% (reset 02.12 12:45 MSK), week 2.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 07:53:31 MSK] AUTOGEN: queued AUR-C06-TASK-SSE (issue #23): Issue #23 [AUR-C06] События в реальном времени — добавить в Python Control Plane поток SSE для событий жизненного цикла 
+[2026-12-02 07:53:32 MSK] AUR-C06-TASK-SSE: start on dispatch/aur-c06-task-sse
+[2026-12-02 07:55:40 MSK] AUR-C06-TASK-SSE: draft PR #182 head 87ecc2c871
+[2026-12-02 07:56:04 MSK] AUR-C06-TASK-SSE: review r1 PR #182: REJECT H0 M2 L0
+[2026-12-02 07:58:23 MSK] AUR-C06-TASK-SSE: review r2 PR #182: REJECT H0 M2 L1
+[2026-12-02 08:01:02 MSK] AUR-C06-TASK-SSE: review r3 PR #182: REJECT H0 M3 L0
+[2026-12-02 08:03:46 MSK] AUR-C06-TASK-SSE: review r4 PR #182: REJECT H0 M2 L0
+[2026-12-02 08:03:46 MSK] AUR-C06-TASK-SSE: -> blocked: ревью после доработки: REJECT H0 M2

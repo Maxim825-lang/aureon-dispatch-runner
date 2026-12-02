@@ -546,19 +546,28 @@
    "head": "2d51c70587b3757502b7539b4d044b58e2dd06ad",
    "note": "merged 13705e71cd, ревью ACCEPT WITH NOTES",
    "at": "02.12 18:06 MSK"
+  },
+  "AUR-B13-PROVIDER-HEALTH-CONTRACT": {
+   "status": "done",
+   "branch": "dispatch/aur-b13-provider-health-contract",
+   "attempts": 1,
+   "pr": 203,
+   "head": "0042c492d20ce50c7e7b21e70d4cb19aaf420587",
+   "note": "merged c00dd6e5ab, ревью ACCEPT",
+   "at": "02.12 18:21 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-F20-W2",
-  "pr": 202,
-  "merge_sha": "13705e71cd26e289b1c620bfec7718b4eee8ef1a",
-  "at": "02.12 18:06 MSK"
+  "id": "AUR-B13-PROVIDER-HEALTH-CONTRACT",
+  "pr": 203,
+  "merge_sha": "c00dd6e5ab21f64c9f684e707125a8b5993ae683",
+  "at": "02.12 18:21 MSK"
  },
  "limits": {
-  "at": "02.12 18:06 MSK",
-  "p": 7.0,
-  "s": 30.0,
+  "at": "02.12 18:17 MSK",
+  "p": 9.0,
+  "s": 31.0,
   "p_reset": 1796241569,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 22:59 MSK",
@@ -569,9 +578,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
+ "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 1,
+ "gen_fail": 0,
  "mig_docs_pause": true
 }

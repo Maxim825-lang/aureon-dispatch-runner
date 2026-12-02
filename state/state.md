@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 02.12 08:27 MSK_
+_обновлено 02.12 08:47 MSK_
 
 **Текущая задача:** —
-**Последняя готовая:** AUR-Q01-CODEAGENT-E2E → PR #185, merge `0c1f8ab238` (02.12 08:27 MSK)
-**Codex лимиты (02.12 08:21 MSK):** 5ч 40.0% (сброс 02.12 12:45 MSK), неделя 6.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
+**Последняя готовая:** AUR-F00-W1-TOAST → PR #186, merge `aa5b203417` (02.12 08:47 MSK)
+**Codex лимиты (02.12 08:27 MSK):** 5ч 48.0% (сброс 02.12 12:45 MSK), неделя 7.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -53,5 +53,6 @@ _обновлено 02.12 08:27 MSK_
 | AUR-G03-PLANNER-INPUT | done | #183 | merged 858c18babd, ревью ACCEPT WITH NOTES |
 | AUR-B03-PROJECTS-CONTRACT | done | #184 | merged 422c3d8252, ревью ACCEPT WITH NOTES |
 | AUR-Q01-CODEAGENT-E2E | done | #185 | merged 0c1f8ab238, ревью ACCEPT WITH NOTES |
+| AUR-F00-W1-TOAST | done | #186 | merged aa5b203417, ревью ACCEPT WITH NOTES |
 
 Журнал событий: events.log

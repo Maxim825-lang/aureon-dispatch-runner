@@ -402,19 +402,28 @@
    "head": "155b4241e3e6e8b9e8d8ad85ff4bc116a7dbd572",
    "note": "merged 0c1f8ab238, ревью ACCEPT WITH NOTES",
    "at": "02.12 08:27 MSK"
+  },
+  "AUR-F00-W1-TOAST": {
+   "status": "done",
+   "branch": "dispatch/aur-f00-w1-toast",
+   "attempts": 1,
+   "pr": 186,
+   "head": "2884c7f1c56f27a2603c07e6c16e63a5d77bfca3",
+   "note": "merged aa5b203417, ревью ACCEPT WITH NOTES",
+   "at": "02.12 08:47 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-Q01-CODEAGENT-E2E",
-  "pr": 185,
-  "merge_sha": "0c1f8ab238e6749f586f34e6027a503c7b870e57",
-  "at": "02.12 08:27 MSK"
+  "id": "AUR-F00-W1-TOAST",
+  "pr": 186,
+  "merge_sha": "aa5b203417848fd61fca91bea3dfce9a7bcc3b41",
+  "at": "02.12 08:47 MSK"
  },
  "limits": {
-  "at": "02.12 08:21 MSK",
-  "p": 40.0,
-  "s": 6.0,
+  "at": "02.12 08:27 MSK",
+  "p": 48.0,
+  "s": 7.0,
   "p_reset": 1796204736,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 12:45 MSK",

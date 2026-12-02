@@ -246,3 +246,11 @@
 [2026-12-02 02:41:44 MSK] AUR-C07-TEST-TIMEOUT: -> blocked: ревью после доработки: REJECT H1 M1
 [2026-12-02 02:42:25 MSK] AUTOGEN: rejected (issue #56 уже done/in_progress/в очереди); fail #1
 [2026-12-02 02:42:25 MSK] queue empty; autogen gave nothing
+[2026-12-02 02:53:15 MSK] AUTOGEN: queued AUR-A02-TASKS-CONTRACT (issue #9): Issue #9 [AUR-A02] — описать в OpenAPI v1 фактический контракт задач Control Plane: создание, список, карточку, возобнов
+[2026-12-02 02:53:16 MSK] AUR-A02-TASKS-CONTRACT: start on dispatch/aur-a02-tasks-contract
+[2026-12-02 02:54:41 MSK] AUR-A02-TASKS-CONTRACT: draft PR #173 head 288fb8d873
+[2026-12-02 02:54:54 MSK] AUR-A02-TASKS-CONTRACT: review r1 PR #173: REJECT H1 M0 L0
+[2026-12-02 02:58:17 MSK] AUR-A02-TASKS-CONTRACT: review r2 PR #173: REJECT H0 M3 L1
+[2026-12-02 03:01:00 MSK] AUR-A02-TASKS-CONTRACT: review r3 PR #173: REJECT H0 M2 L1
+[2026-12-02 03:02:54 MSK] AUR-A02-TASKS-CONTRACT: review r4 PR #173: REJECT H0 M3 L1
+[2026-12-02 03:02:54 MSK] AUR-A02-TASKS-CONTRACT: -> blocked: ревью после доработки: REJECT H0 M3

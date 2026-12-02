@@ -286,3 +286,12 @@
 [2026-12-02 07:12:17 MSK] AUR-F14-W2: checks failed, codex fix attempt 1
 [2026-12-02 07:15:07 MSK] AUR-F14-W2: checks failed, codex fix attempt 2
 [2026-12-02 07:19:12 MSK] AUR-F14-W2: -> blocked: проверки упали после доработки по ревью
+[2026-12-02 07:19:17 MSK] LIMITS: 5h 43.0% (reset 02.12 11:44 MSK), week 58.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-02 07:20:00 MSK] AUTOGEN: queued AUR-C05-TEMPLATE-ARTIFACTS (issue #22): Issue #22 [AUR-C05] Хранение результатов — добавить в сохраняемый результат шаблонного запуска перечень реально созданны
+[2026-12-02 07:20:01 MSK] AUR-C05-TEMPLATE-ARTIFACTS: start on dispatch/aur-c05-template-artifacts
+[2026-12-02 07:21:25 MSK] AUR-C05-TEMPLATE-ARTIFACTS: draft PR #178 head e257f6bc5b
+[2026-12-02 07:21:48 MSK] AUR-C05-TEMPLATE-ARTIFACTS: review r1 PR #178: REJECT H0 M1 L0
+[2026-12-02 07:22:54 MSK] AUR-C05-TEMPLATE-ARTIFACTS: review r2 PR #178: REJECT H0 M1 L0
+[2026-12-02 07:25:06 MSK] AUR-C05-TEMPLATE-ARTIFACTS: review r3 PR #178: REJECT H1 M2 L0
+[2026-12-02 07:26:36 MSK] AUR-C05-TEMPLATE-ARTIFACTS: review r4 PR #178: REJECT H0 M1 L0
+[2026-12-02 07:26:36 MSK] AUR-C05-TEMPLATE-ARTIFACTS: -> blocked: ревью после доработки: REJECT H0 M1

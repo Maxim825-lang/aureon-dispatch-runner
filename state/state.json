@@ -492,6 +492,15 @@
    "head": "abd9b1ab9539ca7b27ea1ff6be446b724d992d3f",
    "note": "ревью после доработки: REJECT H0 M2",
    "at": "02.12 13:38 MSK"
+  },
+  "AUR-G02-READINESS": {
+   "status": "blocked",
+   "branch": "dispatch/aur-g02-readiness",
+   "attempts": 1,
+   "pr": 197,
+   "head": "2a810c7e2262844b3663d5ee4fa842c8b07ccbef",
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "02.12 13:45 MSK"
   }
  },
  "current": null,
@@ -502,9 +511,9 @@
   "at": "02.12 13:11 MSK"
  },
  "limits": {
-  "at": "02.12 13:31 MSK",
-  "p": 44.0,
-  "s": 21.0,
+  "at": "02.12 13:38 MSK",
+  "p": 54.0,
+  "s": 23.0,
   "p_reset": 1796223310,
   "s_reset": 1796791537,
   "p_reset_h": "02.12 17:55 MSK",

@@ -436,3 +436,12 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 13:36:33 MSK] AUR-B12-AUDIT-CONTRACT: review r3 PR #196: REJECT H0 M3 L0
 [2026-12-02 13:38:11 MSK] AUR-B12-AUDIT-CONTRACT: review r4 PR #196: REJECT H0 M2 L0
 [2026-12-02 13:38:11 MSK] AUR-B12-AUDIT-CONTRACT: -> blocked: ревью после доработки: REJECT H0 M2
+[2026-12-02 13:38:13 MSK] LIMITS: 5h 54.0% (reset 02.12 17:55 MSK), week 23.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 13:39:02 MSK] AUTOGEN: queued AUR-G02-READINESS (issue #46): Issue #46 [AUR-G02] Штатный состав агентов — составить матрицу готовности шести агентов из make_agents и определить, как
+[2026-12-02 13:39:03 MSK] AUR-G02-READINESS: start on dispatch/aur-g02-readiness
+[2026-12-02 13:41:04 MSK] AUR-G02-READINESS: draft PR #197 head ef3de91539
+[2026-12-02 13:41:33 MSK] AUR-G02-READINESS: review r1 PR #197: REJECT H0 M2 L0
+[2026-12-02 13:43:03 MSK] AUR-G02-READINESS: review r2 PR #197: REJECT H0 M2 L1
+[2026-12-02 13:44:33 MSK] AUR-G02-READINESS: review r3 PR #197: REJECT H0 M2 L0
+[2026-12-02 13:45:51 MSK] AUR-G02-READINESS: review r4 PR #197: REJECT H0 M2 L0
+[2026-12-02 13:45:51 MSK] AUR-G02-READINESS: -> blocked: ревью после доработки: REJECT H0 M2

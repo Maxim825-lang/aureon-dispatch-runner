@@ -514,3 +514,11 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 19:34:28 MSK] AUTOGEN: rejected (пересекается с открытым PR #204); fail #2
 [2026-12-02 19:45:31 MSK] AUTOGEN: rejected (пересекается с открытым PR #204); fail #3
 [2026-12-02 19:45:31 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)
+[2026-12-02 19:56:22 MSK] AUTOGEN: queued AUR-G04-LOCAL-WORKFLOW (issue #48): Issue #48 [AUR-G04] Цикл разработки вместо run.sh — подготовить в docs/ руководство по одному локальному сценарию: поста
+[2026-12-02 19:56:23 MSK] AUR-G04-LOCAL-WORKFLOW: start on dispatch/aur-g04-local-workflow
+[2026-12-02 19:57:54 MSK] AUR-G04-LOCAL-WORKFLOW: draft PR #205 head 87925679b3
+[2026-12-02 19:58:14 MSK] AUR-G04-LOCAL-WORKFLOW: review r1 PR #205: REJECT H0 M1 L0
+[2026-12-02 20:00:27 MSK] AUR-G04-LOCAL-WORKFLOW: review r2 PR #205: REJECT H0 M1 L0
+[2026-12-02 20:02:18 MSK] AUR-G04-LOCAL-WORKFLOW: review r3 PR #205: REJECT H0 M1 L0
+[2026-12-02 20:03:28 MSK] AUR-G04-LOCAL-WORKFLOW: review r4 PR #205: REJECT H0 M1 L0
+[2026-12-02 20:03:28 MSK] AUR-G04-LOCAL-WORKFLOW: -> blocked: ревью после доработки: REJECT H0 M1

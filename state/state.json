@@ -564,6 +564,15 @@
    "head": "45a090d33f5c54d1c20f8e2427779d5232adfbb6",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "02.12 19:22 MSK"
+  },
+  "AUR-G04-LOCAL-WORKFLOW": {
+   "status": "blocked",
+   "branch": "dispatch/aur-g04-local-workflow",
+   "attempts": 1,
+   "pr": 205,
+   "head": "09835c58a4d2a8054212cc6ebe71c872f58d52a1",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "02.12 20:03 MSK"
   }
  },
  "current": null,
@@ -574,11 +583,11 @@
   "at": "02.12 18:21 MSK"
  },
  "limits": {
-  "at": "02.12 19:44 MSK",
-  "p": 34.0,
+  "at": "02.12 19:55 MSK",
+  "p": 36.0,
   "s": 35.0,
   "p_reset": 1796241569,
-  "s_reset": 1796791536,
+  "s_reset": 1796791537,
   "p_reset_h": "02.12 22:59 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,
@@ -587,7 +596,7 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
+ "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,

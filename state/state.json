@@ -555,6 +555,15 @@
    "head": "0042c492d20ce50c7e7b21e70d4cb19aaf420587",
    "note": "merged c00dd6e5ab, ревью ACCEPT",
    "at": "02.12 18:21 MSK"
+  },
+  "AUR-B10-REVIEW-CHECK-CONTRACT": {
+   "status": "blocked",
+   "branch": "dispatch/aur-b10-review-check-contract",
+   "attempts": 1,
+   "pr": 204,
+   "head": "45a090d33f5c54d1c20f8e2427779d5232adfbb6",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "02.12 19:22 MSK"
   }
  },
  "current": null,
@@ -565,8 +574,8 @@
   "at": "02.12 18:21 MSK"
  },
  "limits": {
-  "at": "02.12 19:05 MSK",
-  "p": 22.0,
+  "at": "02.12 19:16 MSK",
+  "p": 24.0,
   "s": 33.0,
   "p_reset": 1796241569,
   "s_reset": 1796791537,
@@ -578,9 +587,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
+ "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 2,
+ "gen_fail": 0,
  "mig_docs_pause": true
 }

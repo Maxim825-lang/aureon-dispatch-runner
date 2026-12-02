@@ -501,3 +501,11 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 18:44:42 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)
 [2026-12-02 18:55:28 MSK] AUTOGEN: rejected (пересекается с открытым PR #164); fail #1
 [2026-12-02 19:06:38 MSK] AUTOGEN: rejected (пересекается с открытым PR #162); fail #2
+[2026-12-02 19:17:22 MSK] AUTOGEN: queued AUR-B10-REVIEW-CHECK-CONTRACT (issue #35): Issue #35 [AUR-B10] Ревью-гейт для PR — описать контракт статус-чека, который связывает результаты тестов и заключение а
+[2026-12-02 19:17:23 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: start on dispatch/aur-b10-review-check-contract
+[2026-12-02 19:18:40 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: draft PR #204 head 3279701d26
+[2026-12-02 19:19:15 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: review r1 PR #204: REJECT H1 M1 L0
+[2026-12-02 19:20:20 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: review r2 PR #204: REJECT H1 M1 L1
+[2026-12-02 19:21:41 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: review r3 PR #204: REJECT H1 M0 L1
+[2026-12-02 19:22:40 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: review r4 PR #204: REJECT H0 M1 L0
+[2026-12-02 19:22:40 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: -> blocked: ревью после доработки: REJECT H0 M1

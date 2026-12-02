@@ -478,3 +478,10 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 14:07:37 MSK] AUR-B08-GITHUB-READ-CONTRACT: review r4 PR #201: REJECT H0 M1 L0
 [2026-12-02 14:07:37 MSK] AUR-B08-GITHUB-READ-CONTRACT: -> blocked: ревью после доработки: REJECT H0 M1
 [2026-12-02 14:07:40 MSK] PAUSE: 5ч окно 96.0% ≥ 90.0% — ждём сброса 02.12 17:55 MSK
+[2026-12-02 17:59:16 MSK] LIMITS: 5h 0.0% (reset 02.12 22:59 MSK), week 29.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 18:00:04 MSK] AUTOGEN: queued AUR-F20-W2 (issue #73): Issue #73 [AUR-F20] Неделя 2 — после влитого PR #105 добавить на /account настройки тихих часов уведомлений с включением
+[2026-12-02 18:00:05 MSK] AUR-F20-W2: start on dispatch/aur-f20-w2
+[2026-12-02 18:05:35 MSK] AUR-F20-W2: draft PR #202 head 2d51c70587
+[2026-12-02 18:05:56 MSK] AUR-F20-W2: review r1 PR #202: ACCEPT WITH NOTES H0 M0 L2
+[2026-12-02 18:06:05 MSK] AUR-F20-W2: MERGED PR #202 as 13705e71cd
+[2026-12-02 18:06:05 MSK] AUR-F20-W2: -> done: merged 13705e71cd, ревью ACCEPT WITH NOTES

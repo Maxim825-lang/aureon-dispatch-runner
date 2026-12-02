@@ -537,29 +537,38 @@
    "head": "4fc1fca5f31a1859dbbcaa59037c410d98ca5006",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "02.12 14:07 MSK"
+  },
+  "AUR-F20-W2": {
+   "status": "done",
+   "branch": "dispatch/aur-f20-w2",
+   "attempts": 1,
+   "pr": 202,
+   "head": "2d51c70587b3757502b7539b4d044b58e2dd06ad",
+   "note": "merged 13705e71cd, ревью ACCEPT WITH NOTES",
+   "at": "02.12 18:06 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-B16-CONFIG-HISTORY-READ-CONTRACT",
-  "pr": 200,
-  "merge_sha": "75ffca18990c381ec87ee597548f3991aebd2f28",
-  "at": "02.12 14:00 MSK"
+  "id": "AUR-F20-W2",
+  "pr": 202,
+  "merge_sha": "13705e71cd26e289b1c620bfec7718b4eee8ef1a",
+  "at": "02.12 18:06 MSK"
  },
  "limits": {
-  "at": "02.12 17:49 MSK",
-  "p": 96.0,
+  "at": "02.12 17:59 MSK",
+  "p": 0.0,
   "s": 29.0,
-  "p_reset": 1796223311,
+  "p_reset": 1796241556,
   "s_reset": 1796791537,
-  "p_reset_h": "02.12 17:55 MSK",
+  "p_reset_h": "02.12 22:59 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,
   "plan": "plus",
   "reached": null
  },
- "resume_at": "02.12 17:56 MSK",
- "blocked_reason": "5ч окно 96.0% ≥ 90.0% — ждём сброса 02.12 17:55 MSK",
+ "resume_at": null,
+ "blocked_reason": null,
  "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,

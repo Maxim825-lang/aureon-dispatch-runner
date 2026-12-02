@@ -339,6 +339,15 @@
    "head": "66bef4abcf044a4d5a82ad69c53f352d37bfacc7",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "02.12 07:26 MSK"
+  },
+  "AUR-C02-QUEUE-PRIORITY": {
+   "status": "blocked",
+   "branch": "dispatch/aur-c02-queue-priority",
+   "attempts": 1,
+   "pr": 179,
+   "head": "d62cee233e0f43c6cc89d4c110116cf29e9aaf51",
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "02.12 07:36 MSK"
   }
  },
  "current": null,
@@ -349,9 +358,9 @@
   "at": "02.12 06:57 MSK"
  },
  "limits": {
-  "at": "02.12 07:19 MSK",
-  "p": 43.0,
-  "s": 58.0,
+  "at": "02.12 07:27 MSK",
+  "p": 54.0,
+  "s": 59.0,
   "p_reset": 1796201042,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 11:44 MSK",
@@ -363,7 +372,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 2,
+ "consec_blocked": 3,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

@@ -278,3 +278,11 @@
 [2026-12-02 06:57:12 MSK] AUR-C01-CRASH-RECOVERY: review r1 PR #176: ACCEPT H0 M0 L0
 [2026-12-02 06:57:20 MSK] AUR-C01-CRASH-RECOVERY: MERGED PR #176 as df6ca9e6c6
 [2026-12-02 06:57:20 MSK] AUR-C01-CRASH-RECOVERY: -> done: merged df6ca9e6c6, ревью ACCEPT
+[2026-12-02 06:57:59 MSK] AUTOGEN: queued AUR-F14-W2 (issue #67): Issue #67 [AUR-F14] Настройки проекта и подключение моделей — после влитого PR #99 выполнить срез Недели 2: доработать р
+[2026-12-02 06:58:00 MSK] AUR-F14-W2: start on dispatch/aur-f14-w2
+[2026-12-02 07:03:44 MSK] AUR-F14-W2: draft PR #177 head a2077100f0
+[2026-12-02 07:04:10 MSK] AUR-F14-W2: review r1 PR #177: REJECT H0 M2 L0
+[2026-12-02 07:09:06 MSK] AUR-F14-W2: review r2 PR #177: REJECT H0 M1 L1
+[2026-12-02 07:12:17 MSK] AUR-F14-W2: checks failed, codex fix attempt 1
+[2026-12-02 07:15:07 MSK] AUR-F14-W2: checks failed, codex fix attempt 2
+[2026-12-02 07:19:12 MSK] AUR-F14-W2: -> blocked: проверки упали после доработки по ревью

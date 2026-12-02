@@ -357,6 +357,15 @@
    "head": "04d73e3b4417da0a0c649a2b2b2358ade7285bc3",
    "note": "merged b0a491b9ba, ревью ACCEPT WITH NOTES",
    "at": "02.12 07:39 MSK"
+  },
+  "AUR-Q04-LOCAL-PILOT-PLAN": {
+   "status": "blocked",
+   "branch": "dispatch/aur-q04-local-pilot-plan",
+   "attempts": 1,
+   "pr": 181,
+   "head": "631bad4461869f0b46677b94b47a9a18b702a513",
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "02.12 07:52 MSK"
   }
  },
  "current": null,
@@ -367,9 +376,9 @@
   "at": "02.12 07:39 MSK"
  },
  "limits": {
-  "at": "02.12 07:36 MSK",
-  "p": 67.0,
-  "s": 61.0,
+  "at": "02.12 07:39 MSK",
+  "p": 71.0,
+  "s": 62.0,
   "p_reset": 1796201042,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 11:44 MSK",

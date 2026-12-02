@@ -348,19 +348,28 @@
    "head": "d62cee233e0f43c6cc89d4c110116cf29e9aaf51",
    "note": "ревью после доработки: REJECT H0 M2",
    "at": "02.12 07:36 MSK"
+  },
+  "AUR-C04-OFFLINE-BASELINE": {
+   "status": "done",
+   "branch": "dispatch/aur-c04-offline-baseline",
+   "attempts": 1,
+   "pr": 180,
+   "head": "04d73e3b4417da0a0c649a2b2b2358ade7285bc3",
+   "note": "merged b0a491b9ba, ревью ACCEPT WITH NOTES",
+   "at": "02.12 07:39 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-C01-CRASH-RECOVERY",
-  "pr": 176,
-  "merge_sha": "df6ca9e6c64142667dba6d2d17f26db849c0cbac",
-  "at": "02.12 06:57 MSK"
+  "id": "AUR-C04-OFFLINE-BASELINE",
+  "pr": 180,
+  "merge_sha": "b0a491b9ba2f61ce44facf23719bcabe77e4acc5",
+  "at": "02.12 07:39 MSK"
  },
  "limits": {
-  "at": "02.12 07:27 MSK",
-  "p": 54.0,
-  "s": 59.0,
+  "at": "02.12 07:36 MSK",
+  "p": 67.0,
+  "s": 61.0,
   "p_reset": 1796201042,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 11:44 MSK",
@@ -372,7 +381,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 3,
+ "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

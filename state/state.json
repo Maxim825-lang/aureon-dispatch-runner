@@ -465,21 +465,30 @@
    "head": "9999c7c59c82c58f2fc7c2c9603645842c193473",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "02.12 13:09 MSK"
+  },
+  "AUR-G01-WORKFLOW-GRAPH": {
+   "status": "done",
+   "branch": "dispatch/aur-g01-workflow-graph",
+   "attempts": 1,
+   "pr": 193,
+   "head": "c0571a001aabffa8571c26327b671b51f2c17c90",
+   "note": "merged 79876cc652, ревью ACCEPT",
+   "at": "02.12 13:11 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-B15-WEB-INBOX",
-  "pr": 190,
-  "merge_sha": "cb5c568e9930ac6523d2d6ad255d7cbb1c5f2d16",
-  "at": "02.12 09:03 MSK"
+  "id": "AUR-G01-WORKFLOW-GRAPH",
+  "pr": 193,
+  "merge_sha": "79876cc65274c62d08045f19c430694e867a1b9b",
+  "at": "02.12 13:11 MSK"
  },
  "limits": {
-  "at": "02.12 13:02 MSK",
-  "p": 10.0,
-  "s": 16.0,
+  "at": "02.12 13:09 MSK",
+  "p": 19.0,
+  "s": 17.0,
   "p_reset": 1796223310,
-  "s_reset": 1796791537,
+  "s_reset": 1796791536,
   "p_reset_h": "02.12 17:55 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,

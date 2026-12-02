@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 02.12 20:03 MSK_
+_обновлено 02.12 20:11 MSK_
 
 **Текущая задача:** —
 **Последняя готовая:** AUR-B13-PROVIDER-HEALTH-CONTRACT → PR #203, merge `c00dd6e5ab` (02.12 18:21 MSK)
-**Codex лимиты (02.12 19:55 MSK):** 5ч 36.0% (сброс 02.12 22:59 MSK), неделя 35.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
+**Codex лимиты (02.12 20:03 MSK):** 5ч 46.0% (сброс 02.12 22:59 MSK), неделя 36.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -72,5 +72,6 @@ _обновлено 02.12 20:03 MSK_
 | AUR-B13-PROVIDER-HEALTH-CONTRACT | done | #203 | merged c00dd6e5ab, ревью ACCEPT |
 | AUR-B10-REVIEW-CHECK-CONTRACT | blocked | #204 | ревью после доработки: REJECT H0 M1 |
 | AUR-G04-LOCAL-WORKFLOW | blocked | #205 | ревью после доработки: REJECT H0 M1 |
+| AUR-S03-THREAT-MODEL | blocked | #206 | ревью после доработки: REJECT H0 M2 |
 
 Журнал событий: events.log

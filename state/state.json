@@ -573,6 +573,15 @@
    "head": "09835c58a4d2a8054212cc6ebe71c872f58d52a1",
    "note": "ревью после доработки: REJECT H0 M1",
    "at": "02.12 20:03 MSK"
+  },
+  "AUR-S03-THREAT-MODEL": {
+   "status": "blocked",
+   "branch": "dispatch/aur-s03-threat-model",
+   "attempts": 1,
+   "pr": 206,
+   "head": "3cbfca902c0cd39b6378195e8ceb9e07f74a8e54",
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "02.12 20:11 MSK"
   }
  },
  "current": null,
@@ -583,11 +592,11 @@
   "at": "02.12 18:21 MSK"
  },
  "limits": {
-  "at": "02.12 19:55 MSK",
-  "p": 36.0,
-  "s": 35.0,
+  "at": "02.12 20:03 MSK",
+  "p": 46.0,
+  "s": 36.0,
   "p_reset": 1796241569,
-  "s_reset": 1796791537,
+  "s_reset": 1796791536,
   "p_reset_h": "02.12 22:59 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,

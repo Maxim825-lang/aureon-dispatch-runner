@@ -522,3 +522,12 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 20:02:18 MSK] AUR-G04-LOCAL-WORKFLOW: review r3 PR #205: REJECT H0 M1 L0
 [2026-12-02 20:03:28 MSK] AUR-G04-LOCAL-WORKFLOW: review r4 PR #205: REJECT H0 M1 L0
 [2026-12-02 20:03:28 MSK] AUR-G04-LOCAL-WORKFLOW: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-02 20:03:31 MSK] LIMITS: 5h 46.0% (reset 02.12 22:59 MSK), week 36.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 20:04:25 MSK] AUTOGEN: queued AUR-S03-THREAT-MODEL (issue #13): Issue #13 [AUR-S03] Модель угроз агентного контура — описать, как CodeAgent получает инструкции пользователя, добавляет 
+[2026-12-02 20:04:26 MSK] AUR-S03-THREAT-MODEL: start on dispatch/aur-s03-threat-model
+[2026-12-02 20:06:24 MSK] AUR-S03-THREAT-MODEL: draft PR #206 head a5f9462f0e
+[2026-12-02 20:06:50 MSK] AUR-S03-THREAT-MODEL: review r1 PR #206: REJECT H0 M2 L1
+[2026-12-02 20:08:21 MSK] AUR-S03-THREAT-MODEL: review r2 PR #206: REJECT H0 M1 L1
+[2026-12-02 20:09:45 MSK] AUR-S03-THREAT-MODEL: review r3 PR #206: REJECT H0 M1 L1
+[2026-12-02 20:11:14 MSK] AUR-S03-THREAT-MODEL: review r4 PR #206: REJECT H0 M2 L1
+[2026-12-02 20:11:14 MSK] AUR-S03-THREAT-MODEL: -> blocked: ревью после доработки: REJECT H0 M2

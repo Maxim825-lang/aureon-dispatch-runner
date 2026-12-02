@@ -485,12 +485,13 @@
    "at": "02.12 13:22 MSK"
   },
   "AUR-B12-AUDIT-CONTRACT": {
-   "status": "pending",
-   "branch": "dispatch/aur-b12-audit-contract",
-   "attempts": 1,
-   "pr": 195,
-   "head": "b9fae11a2daa903312e58baa51b07d7fce39ece9",
-   "note": "ошибка: cmd failed (128): git push -q origin dispatch/aur-b12-audit-contract\nfatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed to connect to github.com port 443 after 132587 ms: C"
+   "status": "blocked",
+   "branch": "dispatch/aur-b12-audit-contract-12021331",
+   "attempts": 2,
+   "pr": 196,
+   "head": "abd9b1ab9539ca7b27ea1ff6be446b724d992d3f",
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "02.12 13:38 MSK"
   }
  },
  "current": null,
@@ -501,10 +502,10 @@
   "at": "02.12 13:11 MSK"
  },
  "limits": {
-  "at": "02.12 13:22 MSK",
-  "p": 39.0,
-  "s": 20.0,
-  "p_reset": 1796223311,
+  "at": "02.12 13:31 MSK",
+  "p": 44.0,
+  "s": 21.0,
+  "p_reset": 1796223310,
   "s_reset": 1796791537,
   "p_reset_h": "02.12 17:55 MSK",
   "s_reset_h": "09.12 07:45 MSK",

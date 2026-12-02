@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 02.12 13:29 MSK_
+_обновлено 02.12 13:38 MSK_
 
 **Текущая задача:** —
 **Последняя готовая:** AUR-G01-WORKFLOW-GRAPH → PR #193, merge `79876cc652` (02.12 13:11 MSK)
-**Codex лимиты (02.12 13:22 MSK):** 5ч 39.0% (сброс 02.12 17:55 MSK), неделя 20.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
+**Codex лимиты (02.12 13:31 MSK):** 5ч 44.0% (сброс 02.12 17:55 MSK), неделя 21.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -62,7 +62,6 @@ _обновлено 02.12 13:29 MSK_
 | AUR-B04-PROJECT-TASKS-CONTRACT | blocked | #192 | ревью после доработки: REJECT H0 M1 |
 | AUR-G01-WORKFLOW-GRAPH | done | #193 | merged 79876cc652, ревью ACCEPT |
 | AUR-B09-PATCH-PREVIEW | blocked | #194 | ревью после доработки: REJECT H2 M1 |
-| AUR-B12-AUDIT-CONTRACT | pending | #195 | ошибка: cmd failed (128): git push -q origin dispatch/aur-b12-audit-contract
-fatal: unable to access 'https://github.com/Maxim825-lang/AUREO |
+| AUR-B12-AUDIT-CONTRACT | blocked | #196 | ревью после доработки: REJECT H0 M2 |
 
 Журнал событий: events.log

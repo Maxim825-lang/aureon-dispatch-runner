@@ -264,3 +264,11 @@
 [2026-12-02 06:49:56 MSK] AUR-C03-RUN-DEADLINE: review r3 PR #174: REJECT H1 M1 L0
 [2026-12-02 06:51:14 MSK] AUR-C03-RUN-DEADLINE: review r4 PR #174: REJECT H1 M1 L1
 [2026-12-02 06:51:14 MSK] AUR-C03-RUN-DEADLINE: -> blocked: ревью после доработки: REJECT H1 M1
+[2026-12-02 06:51:17 MSK] LIMITS: 5h 10.0% (reset 02.12 11:44 MSK), week 52.0% (reset 07.12 20:50 MSK), free resets 2
+[2026-12-02 06:51:49 MSK] AUTOGEN: queued AUR-Q03-QUEUE-LOAD (issue #51): Issue #51 [AUR-Q03] Нагрузочное тестирование API и очереди — добавить воспроизводимый локальный сценарий конкурентной по
+[2026-12-02 06:51:50 MSK] AUR-Q03-QUEUE-LOAD: start on dispatch/aur-q03-queue-load
+[2026-12-02 06:53:12 MSK] AUR-Q03-QUEUE-LOAD: draft PR #175 head 9a6dbe1432
+[2026-12-02 06:53:37 MSK] AUR-Q03-QUEUE-LOAD: review r1 PR #175: REJECT H0 M1 L0
+[2026-12-02 06:54:42 MSK] AUR-Q03-QUEUE-LOAD: review r2 PR #175: ACCEPT WITH NOTES H0 M0 L0
+[2026-12-02 06:54:48 MSK] AUR-Q03-QUEUE-LOAD: MERGED PR #175 as 4f60c92d41
+[2026-12-02 06:54:48 MSK] AUR-Q03-QUEUE-LOAD: -> done: merged 4f60c92d41, ревью ACCEPT WITH NOTES

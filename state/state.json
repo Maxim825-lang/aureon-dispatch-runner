@@ -303,22 +303,31 @@
    "head": "154826a8258ee522d7d9b5a26e5dec441a615c9c",
    "note": "ревью после доработки: REJECT H1 M1",
    "at": "02.12 06:51 MSK"
+  },
+  "AUR-Q03-QUEUE-LOAD": {
+   "status": "done",
+   "branch": "dispatch/aur-q03-queue-load",
+   "attempts": 1,
+   "pr": 175,
+   "head": "f63ea0089da95c532815e36e08ed3019dc47aada",
+   "note": "merged 4f60c92d41, ревью ACCEPT WITH NOTES",
+   "at": "02.12 06:54 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-F11-W1",
-  "pr": 168,
-  "merge_sha": "1455382e119c6d37db5f1e6f3b6744baebbd4d9a",
-  "at": "02.12 01:48 MSK"
+  "id": "AUR-Q03-QUEUE-LOAD",
+  "pr": 175,
+  "merge_sha": "4f60c92d41c4b7e968a555167b80187c772f696e",
+  "at": "02.12 06:54 MSK"
  },
  "limits": {
-  "at": "02.12 06:43 MSK",
-  "p": 0.0,
-  "s": 51.0,
-  "p_reset": 1796201035,
+  "at": "02.12 06:51 MSK",
+  "p": 10.0,
+  "s": 52.0,
+  "p_reset": 1796201042,
   "s_reset": 1796665824,
-  "p_reset_h": "02.12 11:43 MSK",
+  "p_reset_h": "02.12 11:44 MSK",
   "s_reset_h": "07.12 20:50 MSK",
   "credits": 2,
   "plan": "plus",
@@ -327,7 +336,7 @@
  "resume_at": null,
  "blocked_reason": null,
  "idle": false,
- "consec_blocked": 4,
+ "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,
  "mig_docs_pause": true

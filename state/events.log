@@ -509,3 +509,5 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 19:21:41 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: review r3 PR #204: REJECT H1 M0 L1
 [2026-12-02 19:22:40 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: review r4 PR #204: REJECT H0 M1 L0
 [2026-12-02 19:22:40 MSK] AUR-B10-REVIEW-CHECK-CONTRACT: -> blocked: ревью после доработки: REJECT H0 M1
+[2026-12-02 19:23:29 MSK] AUTOGEN: rejected (пересекается с открытым PR #204); fail #1
+[2026-12-02 19:23:29 MSK] queue empty; autogen gave nothing

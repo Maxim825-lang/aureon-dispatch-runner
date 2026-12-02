@@ -429,6 +429,15 @@
    "head": "aa3c6852693efead3bf12626431552af73321e05",
    "note": "merged 40ff3b213c, ревью ACCEPT",
    "at": "02.12 08:53 MSK"
+  },
+  "AUR-B19-FILES-CONTRACT": {
+   "status": "blocked",
+   "branch": "dispatch/aur-b19-files-contract",
+   "attempts": 1,
+   "pr": 189,
+   "head": "c0514f884cdf182c953f756982d07b67c50ef7ef",
+   "note": "ревью после доработки: REJECT H1 M1",
+   "at": "02.12 09:00 MSK"
   }
  },
  "current": null,
@@ -439,9 +448,9 @@
   "at": "02.12 08:53 MSK"
  },
  "limits": {
-  "at": "02.12 08:50 MSK",
-  "p": 72.0,
-  "s": 11.0,
+  "at": "02.12 08:53 MSK",
+  "p": 77.0,
+  "s": 12.0,
   "p_reset": 1796204736,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 12:45 MSK",

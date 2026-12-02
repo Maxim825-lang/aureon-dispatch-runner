@@ -381,3 +381,10 @@
 [2026-12-02 08:58:58 MSK] AUR-B19-FILES-CONTRACT: review r3 PR #189: REJECT H0 M2 L0
 [2026-12-02 09:00:20 MSK] AUR-B19-FILES-CONTRACT: review r4 PR #189: REJECT H1 M1 L0
 [2026-12-02 09:00:20 MSK] AUR-B19-FILES-CONTRACT: -> blocked: ревью после доработки: REJECT H1 M1
+[2026-12-02 09:00:22 MSK] LIMITS: 5h 88.0% (reset 02.12 12:45 MSK), week 14.0% (reset 09.12 07:45 MSK), free resets 2
+[2026-12-02 09:01:36 MSK] AUTOGEN: queued AUR-B15-WEB-INBOX (issue #40): Issue #40 [AUR-B15] Система уведомлений — реализовать первый серверный срез веб-канала: локальный Python-сервис ленты с 
+[2026-12-02 09:01:36 MSK] AUR-B15-WEB-INBOX: start on dispatch/aur-b15-web-inbox
+[2026-12-02 09:03:02 MSK] AUR-B15-WEB-INBOX: draft PR #190 head 1e64f3c154
+[2026-12-02 09:03:17 MSK] AUR-B15-WEB-INBOX: review r1 PR #190: ACCEPT H0 M0 L0
+[2026-12-02 09:03:24 MSK] AUR-B15-WEB-INBOX: MERGED PR #190 as cb5c568e99
+[2026-12-02 09:03:24 MSK] AUR-B15-WEB-INBOX: -> done: merged cb5c568e99, ревью ACCEPT

@@ -562,3 +562,11 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 23:40:03 MSK] AUTOGEN: rejected (пересекается с открытым PR #191); fail #2
 [2026-12-02 23:50:58 MSK] AUTOGEN: rejected (пересекается с открытым PR #164); fail #3
 [2026-12-02 23:50:58 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)
+[2026-12-03 00:01:45 MSK] AUTOGEN: queued AUR-C08-RESOURCE-LIMITS (issue #25): Issue #25 [AUR-C08] Изоляция запусков — описать первый срез лимитов CPU и памяти для локальных команд CodeAgent и критер
+[2026-12-03 00:01:46 MSK] AUR-C08-RESOURCE-LIMITS: start on dispatch/aur-c08-resource-limits
+[2026-12-03 00:03:32 MSK] AUR-C08-RESOURCE-LIMITS: draft PR #209 head 3eba09397d
+[2026-12-03 00:04:05 MSK] AUR-C08-RESOURCE-LIMITS: review r1 PR #209: REJECT H0 M4 L0
+[2026-12-03 00:18:35 MSK] AUR-C08-RESOURCE-LIMITS: review r2 PR #209: REJECT H0 M2 L1
+[2026-12-03 00:20:19 MSK] AUR-C08-RESOURCE-LIMITS: review r3 PR #209: REJECT H0 M2 L0
+[2026-12-03 00:21:58 MSK] AUR-C08-RESOURCE-LIMITS: review r4 PR #209: REJECT H0 M2 L0
+[2026-12-03 00:21:58 MSK] AUR-C08-RESOURCE-LIMITS: -> blocked: ревью после доработки: REJECT H0 M2

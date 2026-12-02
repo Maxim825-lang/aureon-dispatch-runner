@@ -582,6 +582,15 @@
    "head": "3cbfca902c0cd39b6378195e8ceb9e07f74a8e54",
    "note": "ревью после доработки: REJECT H0 M2",
    "at": "02.12 20:11 MSK"
+  },
+  "AUR-C08-RESOURCE-LIMITS": {
+   "status": "blocked",
+   "branch": "dispatch/aur-c08-resource-limits",
+   "attempts": 1,
+   "pr": 209,
+   "head": "309a6d9d99c3ceef3f357663a29c8f7170216b0d",
+   "note": "ревью после доработки: REJECT H0 M2",
+   "at": "03.12 00:21 MSK"
   }
  },
  "current": null,
@@ -592,11 +601,11 @@
   "at": "02.12 18:21 MSK"
  },
  "limits": {
-  "at": "02.12 23:50 MSK",
-  "p": 8.0,
+  "at": "03.12 00:01 MSK",
+  "p": 10.0,
   "s": 44.0,
   "p_reset": 1796259950,
-  "s_reset": 1796791537,
+  "s_reset": 1796791536,
   "p_reset_h": "03.12 04:05 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,
@@ -605,7 +614,7 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
+ "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,
  "gen_fail": 0,

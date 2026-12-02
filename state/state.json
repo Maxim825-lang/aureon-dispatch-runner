@@ -393,19 +393,28 @@
    "head": "09b6f26e1215453fc30d7997b567d10f29304da3",
    "note": "merged 422c3d8252, ревью ACCEPT WITH NOTES",
    "at": "02.12 08:21 MSK"
+  },
+  "AUR-Q01-CODEAGENT-E2E": {
+   "status": "done",
+   "branch": "dispatch/aur-q01-codeagent-e2e",
+   "attempts": 1,
+   "pr": 185,
+   "head": "155b4241e3e6e8b9e8d8ad85ff4bc116a7dbd572",
+   "note": "merged 0c1f8ab238, ревью ACCEPT WITH NOTES",
+   "at": "02.12 08:27 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-B03-PROJECTS-CONTRACT",
-  "pr": 184,
-  "merge_sha": "422c3d82529e70839f82126bcf53fffe09d7bc21",
-  "at": "02.12 08:21 MSK"
+  "id": "AUR-Q01-CODEAGENT-E2E",
+  "pr": 185,
+  "merge_sha": "0c1f8ab238e6749f586f34e6027a503c7b870e57",
+  "at": "02.12 08:27 MSK"
  },
  "limits": {
-  "at": "02.12 08:17 MSK",
-  "p": 34.0,
-  "s": 5.0,
+  "at": "02.12 08:21 MSK",
+  "p": 40.0,
+  "s": 6.0,
   "p_reset": 1796204736,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 12:45 MSK",

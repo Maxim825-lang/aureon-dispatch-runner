@@ -456,6 +456,15 @@
    "head": "7129e2a0115933f1b83b520ace664e249b942e39",
    "note": "ревью после доработки: REJECT H0 M3",
    "at": "02.12 13:02 MSK"
+  },
+  "AUR-B04-PROJECT-TASKS-CONTRACT": {
+   "status": "blocked",
+   "branch": "dispatch/aur-b04-project-tasks-contract",
+   "attempts": 1,
+   "pr": 192,
+   "head": "9999c7c59c82c58f2fc7c2c9603645842c193473",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "02.12 13:09 MSK"
   }
  },
  "current": null,
@@ -466,11 +475,11 @@
   "at": "02.12 09:03 MSK"
  },
  "limits": {
-  "at": "02.12 12:55 MSK",
-  "p": 0.0,
-  "s": 14.0,
-  "p_reset": 1796223300,
-  "s_reset": 1796791536,
+  "at": "02.12 13:02 MSK",
+  "p": 10.0,
+  "s": 16.0,
+  "p_reset": 1796223310,
+  "s_reset": 1796791537,
   "p_reset_h": "02.12 17:55 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,

@@ -528,6 +528,15 @@
    "head": "e890dc0358166628a2e15a44177a592e95b932f9",
    "note": "merged 75ffca1899, ревью ACCEPT WITH NOTES",
    "at": "02.12 14:00 MSK"
+  },
+  "AUR-B08-GITHUB-READ-CONTRACT": {
+   "status": "blocked",
+   "branch": "dispatch/aur-b08-github-read-contract",
+   "attempts": 1,
+   "pr": 201,
+   "head": "4fc1fca5f31a1859dbbcaa59037c410d98ca5006",
+   "note": "ревью после доработки: REJECT H0 M1",
+   "at": "02.12 14:07 MSK"
   }
  },
  "current": null,
@@ -538,11 +547,11 @@
   "at": "02.12 14:00 MSK"
  },
  "limits": {
-  "at": "02.12 13:55 MSK",
-  "p": 79.0,
-  "s": 27.0,
+  "at": "02.12 14:00 MSK",
+  "p": 86.0,
+  "s": 28.0,
   "p_reset": 1796223310,
-  "s_reset": 1796791536,
+  "s_reset": 1796791537,
   "p_reset_h": "02.12 17:55 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,

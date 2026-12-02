@@ -335,3 +335,5 @@
 [2026-12-02 08:06:49 MSK] AUR-G03-PLANNER-INPUT: review r1 PR #183: ACCEPT WITH NOTES H0 M0 L1
 [2026-12-02 08:06:56 MSK] AUR-G03-PLANNER-INPUT: MERGED PR #183 as 858c18babd
 [2026-12-02 08:06:56 MSK] AUR-G03-PLANNER-INPUT: -> done: merged 858c18babd, ревью ACCEPT WITH NOTES
+[2026-12-02 08:07:49 MSK] AUTOGEN: rejected (запрещённая тема: токен); fail #1
+[2026-12-02 08:07:49 MSK] queue empty; autogen gave nothing

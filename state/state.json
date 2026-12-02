@@ -394,11 +394,11 @@
   "at": "02.12 08:06 MSK"
  },
  "limits": {
-  "at": "02.12 08:03 MSK",
-  "p": 28.0,
-  "s": 4.0,
-  "p_reset": 1796204737,
-  "s_reset": 1796791537,
+  "at": "02.12 08:06 MSK",
+  "p": 33.0,
+  "s": 5.0,
+  "p_reset": 1796204736,
+  "s_reset": 1796791536,
   "p_reset_h": "02.12 12:45 MSK",
   "s_reset_h": "09.12 07:45 MSK",
   "credits": 2,
@@ -407,9 +407,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": false,
+ "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 0,
+ "gen_fail": 1,
  "mig_docs_pause": true
 }

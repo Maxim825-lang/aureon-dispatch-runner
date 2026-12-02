@@ -485,3 +485,5 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-02 18:05:56 MSK] AUR-F20-W2: review r1 PR #202: ACCEPT WITH NOTES H0 M0 L2
 [2026-12-02 18:06:05 MSK] AUR-F20-W2: MERGED PR #202 as 13705e71cd
 [2026-12-02 18:06:05 MSK] AUR-F20-W2: -> done: merged 13705e71cd, ревью ACCEPT WITH NOTES
+[2026-12-02 18:07:10 MSK] AUTOGEN: rejected (пересекается с открытым PR #141); fail #1
+[2026-12-02 18:07:10 MSK] queue empty; autogen gave nothing

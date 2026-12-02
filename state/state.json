@@ -411,19 +411,28 @@
    "head": "2884c7f1c56f27a2603c07e6c16e63a5d77bfca3",
    "note": "merged aa5b203417, ревью ACCEPT WITH NOTES",
    "at": "02.12 08:47 MSK"
+  },
+  "AUR-B18-TEMPLATE-CATALOG": {
+   "status": "done",
+   "branch": "dispatch/aur-b18-template-catalog",
+   "attempts": 1,
+   "pr": 187,
+   "head": "e50258e355d51618684c9812c7d0269001b4d0fc",
+   "note": "merged d89e5ec7cd, ревью ACCEPT WITH NOTES",
+   "at": "02.12 08:50 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-F00-W1-TOAST",
-  "pr": 186,
-  "merge_sha": "aa5b203417848fd61fca91bea3dfce9a7bcc3b41",
-  "at": "02.12 08:47 MSK"
+  "id": "AUR-B18-TEMPLATE-CATALOG",
+  "pr": 187,
+  "merge_sha": "d89e5ec7cd6273c8fef0f8fe98b8c923e328d168",
+  "at": "02.12 08:50 MSK"
  },
  "limits": {
-  "at": "02.12 08:27 MSK",
-  "p": 48.0,
-  "s": 7.0,
+  "at": "02.12 08:47 MSK",
+  "p": 69.0,
+  "s": 11.0,
   "p_reset": 1796204736,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 12:45 MSK",

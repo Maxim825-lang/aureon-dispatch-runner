@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 02.12 13:55 MSK_
+_обновлено 02.12 14:00 MSK_
 
 **Текущая задача:** —
-**Последняя готовая:** AUR-B14-QUOTA-READ-CONTRACT → PR #199, merge `fd46c57358` (02.12 13:55 MSK)
-**Codex лимиты (02.12 13:52 MSK):** 5ч 76.0% (сброс 02.12 17:55 MSK), неделя 26.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
+**Последняя готовая:** AUR-B16-CONFIG-HISTORY-READ-CONTRACT → PR #200, merge `75ffca1899` (02.12 14:00 MSK)
+**Codex лимиты (02.12 13:55 MSK):** 5ч 79.0% (сброс 02.12 17:55 MSK), неделя 27.0% (сброс 09.12 07:45 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -66,5 +66,6 @@ _обновлено 02.12 13:55 MSK_
 | AUR-G02-READINESS | blocked | #197 | ревью после доработки: REJECT H0 M2 |
 | AUR-B05-RUN-MAPPING | blocked | #198 | ревью после доработки: REJECT H0 M1 |
 | AUR-B14-QUOTA-READ-CONTRACT | done | #199 | merged fd46c57358, ревью ACCEPT WITH NOTES |
+| AUR-B16-CONFIG-HISTORY-READ-CONTRACT | done | #200 | merged 75ffca1899, ревью ACCEPT WITH NOTES |
 
 Журнал событий: events.log

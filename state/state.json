@@ -519,19 +519,28 @@
    "head": "5ecdef7e8aa6e615feb766786855ca941e51bede",
    "note": "merged fd46c57358, ревью ACCEPT WITH NOTES",
    "at": "02.12 13:55 MSK"
+  },
+  "AUR-B16-CONFIG-HISTORY-READ-CONTRACT": {
+   "status": "done",
+   "branch": "dispatch/aur-b16-config-history-read-contract",
+   "attempts": 1,
+   "pr": 200,
+   "head": "e890dc0358166628a2e15a44177a592e95b932f9",
+   "note": "merged 75ffca1899, ревью ACCEPT WITH NOTES",
+   "at": "02.12 14:00 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-B14-QUOTA-READ-CONTRACT",
-  "pr": 199,
-  "merge_sha": "fd46c5735843f20d18656a1dc8d827d553672fa4",
-  "at": "02.12 13:55 MSK"
+  "id": "AUR-B16-CONFIG-HISTORY-READ-CONTRACT",
+  "pr": 200,
+  "merge_sha": "75ffca18990c381ec87ee597548f3991aebd2f28",
+  "at": "02.12 14:00 MSK"
  },
  "limits": {
-  "at": "02.12 13:52 MSK",
-  "p": 76.0,
-  "s": 26.0,
+  "at": "02.12 13:55 MSK",
+  "p": 79.0,
+  "s": 27.0,
   "p_reset": 1796223310,
   "s_reset": 1796791536,
   "p_reset_h": "02.12 17:55 MSK",

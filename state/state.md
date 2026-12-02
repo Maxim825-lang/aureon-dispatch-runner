@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 02.12 06:54 MSK_
+_обновлено 02.12 06:57 MSK_
 
 **Текущая задача:** —
-**Последняя готовая:** AUR-Q03-QUEUE-LOAD → PR #175, merge `4f60c92d41` (02.12 06:54 MSK)
-**Codex лимиты (02.12 06:51 MSK):** 5ч 10.0% (сброс 02.12 11:44 MSK), неделя 52.0% (сброс 07.12 20:50 MSK), бесплатных сбросов: 2, план plus
+**Последняя готовая:** AUR-C01-CRASH-RECOVERY → PR #176, merge `df6ca9e6c6` (02.12 06:57 MSK)
+**Codex лимиты (02.12 06:54 MSK):** 5ч 15.0% (сброс 02.12 11:44 MSK), неделя 53.0% (сброс 07.12 20:50 MSK), бесплатных сбросов: 2, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -43,5 +43,6 @@ _обновлено 02.12 06:54 MSK_
 | AUR-A02-TASKS-CONTRACT | blocked | #173 | ревью после доработки: REJECT H0 M3 |
 | AUR-C03-RUN-DEADLINE | blocked | #174 | ревью после доработки: REJECT H1 M1 |
 | AUR-Q03-QUEUE-LOAD | done | #175 | merged 4f60c92d41, ревью ACCEPT WITH NOTES |
+| AUR-C01-CRASH-RECOVERY | done | #176 | merged df6ca9e6c6, ревью ACCEPT |
 
 Журнал событий: events.log

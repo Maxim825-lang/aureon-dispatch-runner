@@ -312,19 +312,28 @@
    "head": "f63ea0089da95c532815e36e08ed3019dc47aada",
    "note": "merged 4f60c92d41, ревью ACCEPT WITH NOTES",
    "at": "02.12 06:54 MSK"
+  },
+  "AUR-C01-CRASH-RECOVERY": {
+   "status": "done",
+   "branch": "dispatch/aur-c01-crash-recovery",
+   "attempts": 1,
+   "pr": 176,
+   "head": "1332d4aa500fb463bb5fee72400147145573fc70",
+   "note": "merged df6ca9e6c6, ревью ACCEPT",
+   "at": "02.12 06:57 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-Q03-QUEUE-LOAD",
-  "pr": 175,
-  "merge_sha": "4f60c92d41c4b7e968a555167b80187c772f696e",
-  "at": "02.12 06:54 MSK"
+  "id": "AUR-C01-CRASH-RECOVERY",
+  "pr": 176,
+  "merge_sha": "df6ca9e6c64142667dba6d2d17f26db849c0cbac",
+  "at": "02.12 06:57 MSK"
  },
  "limits": {
-  "at": "02.12 06:51 MSK",
-  "p": 10.0,
-  "s": 52.0,
+  "at": "02.12 06:54 MSK",
+  "p": 15.0,
+  "s": 53.0,
   "p_reset": 1796201042,
   "s_reset": 1796665824,
   "p_reset_h": "02.12 11:44 MSK",

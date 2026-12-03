@@ -610,22 +610,22 @@
   "at": "03.12 04:21 MSK"
  },
  "limits": {
-  "at": "03.12 20:40 MSK",
-  "p": 90.0,
+  "at": "03.12 20:50 MSK",
+  "p": 0.0,
   "s": 30.0,
-  "p_reset": 1796319924,
+  "p_reset": 1796338224,
   "s_reset": 1796888660,
-  "p_reset_h": "03.12 20:45 MSK",
+  "p_reset_h": "04.12 01:50 MSK",
   "s_reset_h": "10.12 10:44 MSK",
   "credits": 2,
   "plan": "plus",
   "reached": null
  },
- "resume_at": "03.12 20:46 MSK",
- "blocked_reason": "5ч окно 90.0% ≥ 90.0% — ждём сброса 03.12 20:45 MSK",
+ "resume_at": null,
+ "blocked_reason": null,
  "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 0,
+ "gen_fail": 1,
  "mig_docs_pause": true
 }

@@ -603,3 +603,5 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-03 04:20:54 MSK] AUR-D03-HEALTH-SIGNALS: review r1 PR #216: ACCEPT H0 M0 L0
 [2026-12-03 04:21:01 MSK] AUR-D03-HEALTH-SIGNALS: MERGED PR #216 as ca2859fed7
 [2026-12-03 04:21:01 MSK] AUR-D03-HEALTH-SIGNALS: -> done: merged ca2859fed7, ревью ACCEPT
+[2026-12-03 04:22:04 MSK] AUTOGEN: rejected (пересекается с открытым PR #192); fail #1
+[2026-12-03 04:22:04 MSK] queue empty; autogen gave nothing

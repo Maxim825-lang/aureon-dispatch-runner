@@ -426,7 +426,7 @@
 [2026-12-02 13:23:11 MSK] AUR-B12-AUDIT-CONTRACT: start on dispatch/aur-b12-audit-contract
 [2026-12-02 13:25:52 MSK] AUR-B12-AUDIT-CONTRACT: draft PR #195 head b9fae11a2d
 [2026-12-02 13:26:25 MSK] AUR-B12-AUDIT-CONTRACT: review r1 PR #195: REJECT H0 M2 L0
-[2026-12-02 13:29:40 MSK] AUR-B12-AUDIT-CONTRACT: ERROR cmd failed (128): git push -q origin dispatch/aur-b12-audit-contract … … … … … … … … … … … …
+[2026-12-02 13:29:40 MSK] AUR-B12-AUDIT-CONTRACT: ERROR cmd failed (128): git push -q origin dispatch/aur-b12-audit-contract … … … … … … … … … … … … …
 fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed to connect to github.com port 443 after 132587 ms: Could not connect to server
 
 [2026-12-02 13:31:59 MSK] AUR-B12-AUDIT-CONTRACT: start on dispatch/aur-b12-audit-contract-12021331
@@ -848,3 +848,5 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-04 20:36:38 MSK] PAUSE: 5ч окно 91.0% ≥ 90.0% — ждём сброса 04.12 22:10 MSK
 [2026-12-04 22:17:10 MSK] LIMITS: 5h 0.0% (reset 05.12 03:17 MSK), week 85.0% (reset 10.12 10:44 MSK), free resets 2
 [2026-12-04 22:18:00 MSK] AUTOGEN: rejected (пересекается с открытым PR #160); fail #2
+[2026-12-04 22:29:21 MSK] AUTOGEN: rejected (пересекается с открытым PR #163); fail #3
+[2026-12-04 22:29:21 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)

@@ -619,12 +619,12 @@
   "at": "06.12 04:38 MSK"
  },
  "limits": {
-  "at": "06.12 12:37 MSK",
-  "p": 89.0,
-  "s": 67.0,
-  "p_reset": 1796550180,
+  "at": "06.12 12:48 MSK",
+  "p": 0.0,
+  "s": 69.0,
+  "p_reset": 1796568483,
   "s_reset": 1797026423,
-  "p_reset_h": "06.12 12:43 MSK",
+  "p_reset_h": "06.12 17:48 MSK",
   "s_reset_h": "12.12 01:00 MSK",
   "credits": 1,
   "plan": "plus",
@@ -635,6 +635,6 @@
  "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 0,
+ "gen_fail": 1,
  "mig_docs_pause": true
 }

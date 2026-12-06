@@ -1087,3 +1087,5 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-06 04:38:33 MSK] AUR-B02-TEAM-ROLE-SPEC: review r3 PR #231: ACCEPT WITH NOTES H0 M0 L1
 [2026-12-06 04:38:40 MSK] AUR-B02-TEAM-ROLE-SPEC: MERGED PR #231 as 639774af18
 [2026-12-06 04:38:40 MSK] AUR-B02-TEAM-ROLE-SPEC: -> done: merged 639774af18, ревью ACCEPT WITH NOTES
+[2026-12-06 04:39:33 MSK] AUTOGEN: rejected (пересекается с открытым PR #160); fail #1
+[2026-12-06 04:39:33 MSK] queue empty; autogen gave nothing

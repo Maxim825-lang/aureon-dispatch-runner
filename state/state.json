@@ -600,18 +600,27 @@
    "head": "553295b184882638f281c2b6aaccaf0c5083099d",
    "note": "merged ca2859fed7, ревью ACCEPT",
    "at": "03.12 04:21 MSK"
+  },
+  "AUR-B02-TEAM-ROLE-SPEC": {
+   "status": "done",
+   "branch": "dispatch/aur-b02-team-role-spec",
+   "attempts": 1,
+   "pr": 231,
+   "head": "7fcd6ef46374451dcc85ebe0b9ec2371263bc323",
+   "note": "merged 639774af18, ревью ACCEPT WITH NOTES",
+   "at": "06.12 04:38 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-D03-HEALTH-SIGNALS",
-  "pr": 216,
-  "merge_sha": "ca2859fed718c67d84d0bbc0e5ac508b9e137106",
-  "at": "03.12 04:21 MSK"
+  "id": "AUR-B02-TEAM-ROLE-SPEC",
+  "pr": 231,
+  "merge_sha": "639774af186508a4a78db510b49655717390e073",
+  "at": "06.12 04:38 MSK"
  },
  "limits": {
-  "at": "06.12 04:23 MSK",
-  "p": 21.0,
+  "at": "06.12 04:33 MSK",
+  "p": 22.0,
   "s": 46.0,
   "p_reset": 1796531617,
   "s_reset": 1797026423,
@@ -623,9 +632,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
+ "idle": false,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 1,
+ "gen_fail": 0,
  "mig_docs_pause": true
 }

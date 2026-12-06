@@ -1079,3 +1079,11 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-06 04:13:07 MSK] AUTOGEN: rejected (пересекается с открытым PR #192); fail #3
 [2026-12-06 04:13:07 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)
 [2026-12-06 04:23:49 MSK] AUTOGEN: rejected (пересекается с открытым PR #192); fail #1
+[2026-12-06 04:34:59 MSK] AUTOGEN: queued AUR-B02-TEAM-ROLE-SPEC (issue #27): Issue #27 [AUR-B02] Роли команды — описать четыре проектные роли и правила изменения состава команды. Сопоставить требов
+[2026-12-06 04:35:00 MSK] AUR-B02-TEAM-ROLE-SPEC: start on dispatch/aur-b02-team-role-spec
+[2026-12-06 04:36:19 MSK] AUR-B02-TEAM-ROLE-SPEC: draft PR #231 head 7a78bc37e6
+[2026-12-06 04:36:38 MSK] AUR-B02-TEAM-ROLE-SPEC: review r1 PR #231: REJECT H0 M1 L0
+[2026-12-06 04:37:43 MSK] AUR-B02-TEAM-ROLE-SPEC: review r2 PR #231: REJECT H0 M1 L0
+[2026-12-06 04:38:33 MSK] AUR-B02-TEAM-ROLE-SPEC: review r3 PR #231: ACCEPT WITH NOTES H0 M0 L1
+[2026-12-06 04:38:40 MSK] AUR-B02-TEAM-ROLE-SPEC: MERGED PR #231 as 639774af18
+[2026-12-06 04:38:40 MSK] AUR-B02-TEAM-ROLE-SPEC: -> done: merged 639774af18, ревью ACCEPT WITH NOTES

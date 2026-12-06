@@ -1,9 +1,9 @@
 # AUREON dispatch — state
-_обновлено 06.12 04:23 MSK_
+_обновлено 06.12 04:38 MSK_
 
 **Текущая задача:** —
-**Последняя готовая:** AUR-D03-HEALTH-SIGNALS → PR #216, merge `ca2859fed7` (03.12 04:21 MSK)
-**Codex лимиты (06.12 04:23 MSK):** 5ч 21.0% (сброс 06.12 07:33 MSK), неделя 46.0% (сброс 12.12 01:00 MSK), бесплатных сбросов: 1, план plus
+**Последняя готовая:** AUR-B02-TEAM-ROLE-SPEC → PR #231, merge `639774af18` (06.12 04:38 MSK)
+**Codex лимиты (06.12 04:33 MSK):** 5ч 22.0% (сброс 06.12 07:33 MSK), неделя 46.0% (сброс 12.12 01:00 MSK), бесплатных сбросов: 1, план plus
 **Следующий запуск:** по расписанию (каждые 20 мин)
 
 | задача | статус | PR | заметка |
@@ -75,5 +75,6 @@ _обновлено 06.12 04:23 MSK_
 | AUR-S03-THREAT-MODEL | blocked | #206 | ревью после доработки: REJECT H0 M2 |
 | AUR-C08-RESOURCE-LIMITS | blocked | #209 | ревью после доработки: REJECT H0 M2 |
 | AUR-D03-HEALTH-SIGNALS | done | #216 | merged ca2859fed7, ревью ACCEPT |
+| AUR-B02-TEAM-ROLE-SPEC | done | #231 | merged 639774af18, ревью ACCEPT WITH NOTES |
 
 Журнал событий: events.log

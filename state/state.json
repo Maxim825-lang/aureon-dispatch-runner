@@ -619,7 +619,7 @@
   "at": "06.12 04:38 MSK"
  },
  "limits": {
-  "at": "06.12 15:32 MSK",
+  "at": "06.12 15:42 MSK",
   "p": 100.0,
   "s": 84.0,
   "p_reset": 1796568491,
@@ -628,7 +628,7 @@
   "s_reset_h": "12.12 01:00 MSK",
   "credits": 1,
   "plan": "plus",
-  "reached": null
+  "reached": "rate_limit_reached"
  },
  "resume_at": "06.12 17:49 MSK",
  "blocked_reason": "5ч окно 100.0% ≥ 90.0% — ждём сброса 06.12 17:48 MSK",

@@ -1221,3 +1221,6 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-06 22:57:21 MSK] AUR-F13-W2: checks failed, codex fix attempt 1
 [2026-12-06 22:59:32 MSK] AUR-F13-W2: checks failed, codex fix attempt 2
 [2026-12-06 23:02:00 MSK] AUR-F13-W2: -> blocked: проверки упали после доработки по ревью
+[2026-12-06 23:02:08 MSK] LIMITS: 5h 57.0% (reset 07.12 01:27 MSK), week 9.0% (reset 13.12 20:27 MSK), free resets 0
+[2026-12-06 23:02:59 MSK] AUTOGEN: rejected (пересекается с открытым PR #164); fail #1
+[2026-12-06 23:02:59 MSK] queue empty; autogen gave nothing

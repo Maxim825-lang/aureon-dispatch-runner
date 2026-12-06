@@ -1212,3 +1212,12 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-06 22:06:01 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)
 [2026-12-06 22:17:05 MSK] AUTOGEN: rejected (пересекается с открытым PR #164); fail #1
 [2026-12-06 22:27:42 MSK] AUTOGEN: rejected (пересекается с открытым PR #164); fail #2
+[2026-12-06 22:39:01 MSK] AUTOGEN: queued AUR-F13-W2 (issue #66): Issue #66 [AUR-F13] Центр уведомлений, неделя 2 — после влитого PR #154 сохранять настройки каналов и отметки прочтения 
+[2026-12-06 22:39:02 MSK] AUR-F13-W2: start on dispatch/aur-f13-w2
+[2026-12-06 22:43:03 MSK] AUR-F13-W2: draft PR #236 head 840496cd5f
+[2026-12-06 22:43:28 MSK] AUR-F13-W2: review r1 PR #236: REJECT H0 M3 L0
+[2026-12-06 22:47:54 MSK] AUR-F13-W2: review r2 PR #236: REJECT H0 M2 L0
+[2026-12-06 22:54:52 MSK] AUR-F13-W2: review r3 PR #236: REJECT H0 M2 L0
+[2026-12-06 22:57:21 MSK] AUR-F13-W2: checks failed, codex fix attempt 1
+[2026-12-06 22:59:32 MSK] AUR-F13-W2: checks failed, codex fix attempt 2
+[2026-12-06 23:02:00 MSK] AUR-F13-W2: -> blocked: проверки упали после доработки по ревью

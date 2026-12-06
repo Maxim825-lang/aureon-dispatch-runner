@@ -609,6 +609,15 @@
    "head": "7fcd6ef46374451dcc85ebe0b9ec2371263bc323",
    "note": "merged 639774af18, ревью ACCEPT WITH NOTES",
    "at": "06.12 04:38 MSK"
+  },
+  "AUR-F13-W2": {
+   "status": "blocked",
+   "branch": "dispatch/aur-f13-w2",
+   "attempts": 1,
+   "pr": 236,
+   "head": "9de6f66fa63bf2f69dea93615b394696917e166a",
+   "note": "проверки упали после доработки по ревью",
+   "at": "06.12 23:02 MSK"
   }
  },
  "current": null,
@@ -619,9 +628,9 @@
   "at": "06.12 04:38 MSK"
  },
  "limits": {
-  "at": "06.12 22:27 MSK",
-  "p": 21.0,
-  "s": 3.0,
+  "at": "06.12 22:37 MSK",
+  "p": 23.0,
+  "s": 4.0,
   "p_reset": 1796596049,
   "s_reset": 1797182849,
   "p_reset_h": "07.12 01:27 MSK",
@@ -632,9 +641,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
- "consec_blocked": 0,
+ "idle": false,
+ "consec_blocked": 1,
  "autogen_paused": null,
- "gen_fail": 2,
+ "gen_fail": 0,
  "mig_docs_pause": true
 }

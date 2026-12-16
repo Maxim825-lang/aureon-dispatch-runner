@@ -628,13 +628,13 @@
   "at": "06.12 04:38 MSK"
  },
  "limits": {
-  "at": "16.12 22:56 MSK",
+  "at": "16.12 23:06 MSK",
   "p": 19.0,
   "s": 25.0,
   "p_reset": 1797453545,
-  "s_reset": 1797967199,
+  "s_reset": 1797967200,
   "p_reset_h": "16.12 23:39 MSK",
-  "s_reset_h": "22.12 22:19 MSK",
+  "s_reset_h": "22.12 22:20 MSK",
   "credits": 0,
   "plan": "plus",
   "reached": null

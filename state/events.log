@@ -2264,3 +2264,5 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-18 10:57:15 MSK] AUTOGEN: rejected (пересекается с открытым PR #162); fail #2
 [2026-12-18 11:07:50 MSK] AUTOGEN: rejected (пересекается с открытым PR #163); fail #3
 [2026-12-18 11:07:50 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)
+[2026-12-18 11:17:53 MSK] LIMITS: 5h 1.0% (reset 18.12 16:07 MSK), week 46.0% (reset 22.12 22:19 MSK), free resets 0
+[2026-12-18 11:18:34 MSK] AUTOGEN: rejected (пересекается с открытым PR #160); fail #1

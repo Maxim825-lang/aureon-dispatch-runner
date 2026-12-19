@@ -2402,3 +2402,9 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-19 19:33:58 MSK] PAUSE: темп недели: 66.0% > допустимых 65% (нет бесплатных сбросов)
 [2026-12-19 19:44:01 MSK] PAUSE: темп недели: 66.0% > допустимых 66% (нет бесплатных сбросов)
 [2026-12-19 20:35:22 MSK] AUTOGEN: rejected (пересекается с открытым PR #163); fail #1
+[2026-12-19 20:46:15 MSK] AUTOGEN: queued AUR-A01-Q8-CLI-CLEANUP (issue #296): Issue #296 [AUR-A01] Q8 — устранить утечку фоновых дочерних процессов CLI после штатного завершения родителя. Сохранять 
+[2026-12-19 20:46:16 MSK] AUR-A01-Q8-CLI-CLEANUP: start on dispatch/aur-a01-q8-cli-cleanup
+[2026-12-19 20:47:48 MSK] AUR-A01-Q8-CLI-CLEANUP: draft PR #306 head 16980e1537
+[2026-12-19 20:48:07 MSK] AUR-A01-Q8-CLI-CLEANUP: review r1 PR #306: ACCEPT WITH NOTES H0 M0 L2
+[2026-12-19 20:48:13 MSK] AUR-A01-Q8-CLI-CLEANUP: MERGED PR #306 as b0e20d3da5
+[2026-12-19 20:48:13 MSK] AUR-A01-Q8-CLI-CLEANUP: -> done: merged b0e20d3da5, ревью ACCEPT WITH NOTES

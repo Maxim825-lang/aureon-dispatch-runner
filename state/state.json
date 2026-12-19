@@ -618,18 +618,27 @@
    "head": "9de6f66fa63bf2f69dea93615b394696917e166a",
    "note": "проверки упали после доработки по ревью",
    "at": "06.12 23:02 MSK"
+  },
+  "AUR-A01-Q8-CLI-CLEANUP": {
+   "status": "done",
+   "branch": "dispatch/aur-a01-q8-cli-cleanup",
+   "attempts": 1,
+   "pr": 306,
+   "head": "16980e1537dab9a583b017a17c4d77d2b96a91dd",
+   "note": "merged b0e20d3da5, ревью ACCEPT WITH NOTES",
+   "at": "19.12 20:48 MSK"
   }
  },
  "current": null,
  "last_done": {
-  "id": "AUR-B02-TEAM-ROLE-SPEC",
-  "pr": 231,
-  "merge_sha": "639774af186508a4a78db510b49655717390e073",
-  "at": "06.12 04:38 MSK"
+  "id": "AUR-A01-Q8-CLI-CLEANUP",
+  "pr": 306,
+  "merge_sha": "b0e20d3da59eebacfa482b0622f5d203cb8a5d3f",
+  "at": "19.12 20:48 MSK"
  },
  "limits": {
-  "at": "19.12 20:34 MSK",
-  "p": 3.0,
+  "at": "19.12 20:45 MSK",
+  "p": 5.0,
   "s": 66.0,
   "p_reset": 1797714768,
   "s_reset": 1797967199,
@@ -641,9 +650,9 @@
  },
  "resume_at": null,
  "blocked_reason": null,
- "idle": true,
- "consec_blocked": 1,
+ "idle": false,
+ "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 1,
+ "gen_fail": 0,
  "mig_docs_pause": true
 }

@@ -2408,3 +2408,4 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2026-12-19 20:48:07 MSK] AUR-A01-Q8-CLI-CLEANUP: review r1 PR #306: ACCEPT WITH NOTES H0 M0 L2
 [2026-12-19 20:48:13 MSK] AUR-A01-Q8-CLI-CLEANUP: MERGED PR #306 as b0e20d3da5
 [2026-12-19 20:48:13 MSK] AUR-A01-Q8-CLI-CLEANUP: -> done: merged b0e20d3da5, ревью ACCEPT WITH NOTES
+[2026-12-19 20:48:16 MSK] PAUSE: темп недели: 67.0% > допустимых 66% (нет бесплатных сбросов)

@@ -637,9 +637,9 @@
   "at": "19.12 20:48 MSK"
  },
  "limits": {
-  "at": "22.12 23:07 MSK",
-  "p": 11.0,
-  "s": 91.0,
+  "at": "22.12 23:17 MSK",
+  "p": 21.0,
+  "s": 93.0,
   "p_reset": 1797987693,
   "s_reset": 1798322657,
   "p_reset_h": "23.12 04:01 MSK",
@@ -649,7 +649,7 @@
   "reached": null
  },
  "resume_at": "27.12 01:05 MSK",
- "blocked_reason": "неделя 91.0% ≥ 90.0% — ждём 27.12 01:04 MSK",
+ "blocked_reason": "неделя 93.0% ≥ 90.0% — ждём 27.12 01:04 MSK",
  "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,

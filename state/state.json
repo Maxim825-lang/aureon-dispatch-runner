@@ -637,22 +637,22 @@
   "at": "19.12 20:48 MSK"
  },
  "limits": {
-  "at": "26.12 01:41 MSK",
+  "at": "26.12 01:51 MSK",
   "p": 0.0,
-  "s": 100.0,
-  "p_reset": 1798256478,
-  "s_reset": 1798322657,
-  "p_reset_h": "26.12 06:41 MSK",
-  "s_reset_h": "27.12 01:04 MSK",
+  "s": 0.0,
+  "p_reset": 1798257081,
+  "s_reset": 1798843881,
+  "p_reset_h": "26.12 06:51 MSK",
+  "s_reset_h": "02.01 01:51 MSK",
   "credits": 0,
   "plan": "plus",
-  "reached": "rate_limit_reached"
+  "reached": null
  },
- "resume_at": "27.12 01:05 MSK",
- "blocked_reason": "неделя 100.0% ≥ 90.0% — ждём 27.12 01:04 MSK",
+ "resume_at": null,
+ "blocked_reason": null,
  "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 0,
+ "gen_fail": 1,
  "mig_docs_pause": true
 }

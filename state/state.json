@@ -637,9 +637,9 @@
   "at": "19.12 20:48 MSK"
  },
  "limits": {
-  "at": "26.12 19:21 MSK",
-  "p": 12.0,
-  "s": 20.0,
+  "at": "26.12 19:32 MSK",
+  "p": 14.0,
+  "s": 21.0,
   "p_reset": 1798311902,
   "s_reset": 1798843891,
   "p_reset_h": "26.12 22:05 MSK",
@@ -649,7 +649,7 @@
   "reached": null
  },
  "resume_at": null,
- "blocked_reason": null,
+ "blocked_reason": "темп недели: 21.0% > допустимых 21% (нет бесплатных сбросов)",
  "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,

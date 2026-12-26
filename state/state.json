@@ -637,9 +637,9 @@
   "at": "19.12 20:48 MSK"
  },
  "limits": {
-  "at": "26.12 09:10 MSK",
-  "p": 21.0,
-  "s": 10.0,
+  "at": "26.12 09:21 MSK",
+  "p": 22.0,
+  "s": 11.0,
   "p_reset": 1798275095,
   "s_reset": 1798843891,
   "p_reset_h": "26.12 11:51 MSK",
@@ -653,6 +653,6 @@
  "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 0,
+ "gen_fail": 1,
  "mig_docs_pause": true
 }

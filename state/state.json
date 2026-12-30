@@ -637,22 +637,22 @@
   "at": "19.12 20:48 MSK"
  },
  "limits": {
-  "at": "30.12 15:02 MSK",
+  "at": "30.12 15:12 MSK",
   "p": 0.0,
   "s": 16.0,
-  "p_reset": 1798650138,
+  "p_reset": 1798650741,
   "s_reset": 1799200668,
-  "p_reset_h": "30.12 20:02 MSK",
+  "p_reset_h": "30.12 20:12 MSK",
   "s_reset_h": "06.01 04:57 MSK",
   "credits": 0,
   "plan": "plus",
   "reached": null
  },
  "resume_at": null,
- "blocked_reason": "темп недели: 16.0% > допустимых 16% (нет бесплатных сбросов)",
+ "blocked_reason": null,
  "idle": true,
  "consec_blocked": 0,
  "autogen_paused": null,
- "gen_fail": 0,
+ "gen_fail": 1,
  "mig_docs_pause": true
 }

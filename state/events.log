@@ -3230,3 +3230,4 @@ fatal: unable to access 'https://github.com/Maxim825-lang/AUREON.git/': Failed t
 [2027-01-01 02:50:23 MSK] AUTOGEN: 3 failed generations, retrying next cycle (no pause)
 [2027-01-01 03:00:25 MSK] PAUSE: темп недели: 38.0% > допустимых 37% (нет бесплатных сбросов)
 [2027-01-01 03:10:28 MSK] PAUSE: темп недели: 38.0% > допустимых 38% (нет бесплатных сбросов)
+[2027-01-01 04:01:19 MSK] AUTOGEN: rejected (пересекается с открытым PR #164); fail #1
